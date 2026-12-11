@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦌 Pandeer-chan Live2D Studio
+# Pandeer-chan Live2D Studio
 
 **A lightweight, zero-Cubism-SDK Live2D virtual character studio & transparent OBS broadcast overlay powered by React 19, TypeScript, native WebGL2 mesh deformation, and 100% local MediaPipe webcam face tracking — complete with plug-and-play single-folder character packs and a built-in Nano Banana 3 AI layer-splitting Agent Skill.**
 

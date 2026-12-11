@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦌 Pandeer-chan Live2D Studio
+# Pandeer-chan Live2D Studio
 
 **基于 React 19 + TypeScript + 原生 WebGL2 网格变形 + MediaPipe 纯本地摄像头面捕打造的轻量级 Live2D 虚拟形象交互工作台与 OBS 无背景透明直播源，内置单目录即插即用角色包架构与跨平台 Nano Banana 3 AI 自动拆图 Agent Skill。**
 
