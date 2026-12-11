@@ -14,8 +14,6 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)
 
-👤 Author & Original Character Designer: **[@vonzoxo on X (Twitter)](https://x.com/vonzoxo)**
-
 </div>
 
 ---
@@ -24,7 +22,7 @@
 
 ![Pandeer-chan Live2D Studio Preview](./docs/preview.png)
 
-| 17-Layer 2.5D Explode Inspector & Star Eyes (`Pandeer-chan-Q`) | Starry Night Dark Theme & Japanese UI (`DeepSeek-Maid`) |
+| 17-Layer 2.5D Explode Inspector & Star Eyes (`Pandeer-chan-Q`)<br/><sub>Original Character © [@vonzoxo](https://x.com/vonzoxo) · Commercial Use Prohibited Without Authorization</sub> | Starry Night Dark Theme & Japanese UI (`DeepSeek-Maid`) |
 | :---: | :---: |
 | ![17-Layer Explode View](./docs/preview-explode.png) | ![DeepSeek-Maid Starry Night Japanese UI](./docs/preview-deepseek.png) |
 

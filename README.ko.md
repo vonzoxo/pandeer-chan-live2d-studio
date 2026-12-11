@@ -14,8 +14,6 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | **한국어**
 
-👤 제작자 & 오리지널 캐릭터 디자이너: **[X (Twitter) @vonzoxo](https://x.com/vonzoxo)**
-
 </div>
 
 ---
@@ -24,7 +22,7 @@
 
 ![Pandeer-chan Live2D Studio Preview](./docs/preview.png)
 
-| 17 레이어 2.5D 분해도 & 별빛 눈동자 (`Pandeer-chan-Q`) | 별빛 밤 다크 테마 · 일본어 UI (`DeepSeek-Maid`) |
+| 17 레이어 2.5D 분해도 & 별빛 눈동자 (`Pandeer-chan-Q`)<br/><sub>오리지널 캐릭터 © [@vonzoxo](https://x.com/vonzoxo) · 무단 상업적 이용 금지</sub> | 별빛 밤 다크 테마 · 일본어 UI (`DeepSeek-Maid`) |
 | :---: | :---: |
 | ![17 레이어 분해도](./docs/preview-explode.png) | ![DeepSeek 메이드 다크 테마](./docs/preview-deepseek.png) |
 

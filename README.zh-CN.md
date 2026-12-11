@@ -14,8 +14,6 @@
 
 [English](./README.md) | **简体中文** | [日本語](./README.ja.md) | [한국어](./README.ko.md)
 
-👤 作者与原创虚拟形象设计：**[X (Twitter) @vonzoxo](https://x.com/vonzoxo)**
-
 </div>
 
 ---
@@ -24,7 +22,7 @@
 
 ![Pandeer-chan Live2D Studio Preview](./docs/preview.png)
 
-| 17 独立层 2.5D 爆炸视图与星星眼（`Q版-潘迪酱`） | 星空夜暗色主题 · 日语界面（`DeepSeek女仆`） |
+| 17 独立层 2.5D 爆炸视图与星星眼（`Q版-潘迪酱`）<br/><sub>原创形象声明：版权归属 [@vonzoxo](https://x.com/vonzoxo)，未授权禁止商用</sub> | 星空夜暗色主题 · 日语界面（`DeepSeek女仆`） |
 | :---: | :---: |
 | ![17 层爆炸视图](./docs/preview-explode.png) | ![DeepSeek女仆星空夜日语界面](./docs/preview-deepseek.png) |
 

@@ -14,8 +14,6 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | **日本語** | [한국어](./README.ko.md)
 
-👤 作者・オリジナルキャラクターデザイン：**[X (Twitter) @vonzoxo](https://x.com/vonzoxo)**
-
 </div>
 
 ---
@@ -24,7 +22,7 @@
 
 ![Pandeer-chan Live2D Studio Preview](./docs/preview.png)
 
-| 17 レイヤー 2.5D 分解ビュー＆星目（`Pandeer-chan-Q`） | 星空ダークテーマ・日本語 UI（`DeepSeek-Maid`） |
+| 17 レイヤー 2.5D 分解ビュー＆星目（`Pandeer-chan-Q`）<br/><sub>オリジナルキャラクター © [@vonzoxo](https://x.com/vonzoxo)・無断商用利用禁止</sub> | 星空ダークテーマ・日本語 UI（`DeepSeek-Maid`） |
 | :---: | :---: |
 | ![17レイヤー分解ビュー](./docs/preview-explode.png) | ![DeepSeekメイド星空日本語UI](./docs/preview-deepseek.png) |
 
