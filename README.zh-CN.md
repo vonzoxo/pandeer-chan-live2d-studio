@@ -4,6 +4,7 @@
 
 **基于 React 19 + TypeScript + 原生 WebGL2 网格变形 + MediaPipe 纯本地摄像头面捕打造的轻量级 Live2D 虚拟形象交互工作台与 OBS 无背景透明直播源，内置单目录即插即用角色包架构与跨平台 Nano Banana 3 AI 自动拆图 Agent Skill。**
 
+[![X: @vonzoxo](https://img.shields.io/badge/关注作者%20X-@vonzoxo-000000?logo=x&logoColor=white)](https://x.com/vonzoxo)
 [![License: AGPL v3](https://img.shields.io/badge/代码协议-AGPL--3.0-blue.svg)](./LICENSE)
 [![Assets: All Rights Reserved](https://img.shields.io/badge/原创形象版权-All%20Rights%20Reserved-red.svg)](./ASSETS_LICENSE.md)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
@@ -12,6 +13,8 @@
 [![MediaPipe](https://img.shields.io/badge/面捕推理-MediaPipe%20纯本地%20WASM-00A86B)](https://developers.google.com/mediapipe)
 
 [English](./README.md) | **简体中文** | [日本語](./README.ja.md) | [한국어](./README.ko.md)
+
+👤 作者与原创虚拟形象设计：**[X (Twitter) @vonzoxo](https://x.com/vonzoxo)**
 
 </div>
 

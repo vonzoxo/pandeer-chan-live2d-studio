@@ -4,6 +4,7 @@
 
 **A lightweight, zero-Cubism-SDK Live2D virtual character studio & transparent OBS broadcast overlay powered by React 19, TypeScript, native WebGL2 mesh deformation, and 100% local MediaPipe webcam face tracking — complete with plug-and-play single-folder character packs and a built-in Nano Banana 3 AI layer-splitting Agent Skill.**
 
+[![X: @vonzoxo](https://img.shields.io/badge/Follow%20on%20X-@vonzoxo-000000?logo=x&logoColor=white)](https://x.com/vonzoxo)
 [![License: AGPL v3](https://img.shields.io/badge/Code%20License-AGPL--3.0-blue.svg)](./LICENSE)
 [![Assets: All Rights Reserved](https://img.shields.io/badge/Original%20Art-All%20Rights%20Reserved-red.svg)](./ASSETS_LICENSE.md)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
@@ -12,6 +13,8 @@
 [![MediaPipe](https://img.shields.io/badge/Face%20Tracking-MediaPipe%20Local%20WASM-00A86B)](https://developers.google.com/mediapipe)
 
 **English** | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)
+
+👤 Author & Original Character Designer: **[@vonzoxo on X (Twitter)](https://x.com/vonzoxo)**
 
 </div>
 

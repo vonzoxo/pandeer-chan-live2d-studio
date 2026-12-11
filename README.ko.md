@@ -4,6 +4,7 @@
 
 **React 19 + TypeScript + 네이티브 WebGL2 메시 변형 + MediaPipe 100% 로컬 웹캠 얼굴 트래킹으로 구축된 Cubism SDK 없는 초경량 Live2D 버추얼 캐릭터 스튜디오 & OBS 투명 배경 방송 오버레이. 단일 폴더 플러그 앤 플레이 캐릭터 팩과 Nano Banana 3 전용 AI 자동 레이어 분리 Agent Skill을 기본 내장했습니다.**
 
+[![X: @vonzoxo](https://img.shields.io/badge/X%20팔로우-@vonzoxo-000000?logo=x&logoColor=white)](https://x.com/vonzoxo)
 [![License: AGPL v3](https://img.shields.io/badge/코드%20라이선스-AGPL--3.0-blue.svg)](./LICENSE)
 [![Assets: All Rights Reserved](https://img.shields.io/badge/오리지널%20아트-All%20Rights%20Reserved-red.svg)](./ASSETS_LICENSE.md)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
@@ -12,6 +13,8 @@
 [![MediaPipe](https://img.shields.io/badge/얼굴%20트래킹-MediaPipe%20로컬%20WASM-00A86B)](https://developers.google.com/mediapipe)
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | **한국어**
+
+👤 제작자 & 오리지널 캐릭터 디자이너: **[X (Twitter) @vonzoxo](https://x.com/vonzoxo)**
 
 </div>
 
