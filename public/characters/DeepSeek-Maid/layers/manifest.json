@@ -1,0 +1,77 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 1152
+  },
+  "layers": {
+    "acc_left": {
+      "file": "/characters/DeepSeek-Maid/layers/acc_left.png"
+    },
+    "acc_right": {
+      "file": "/characters/DeepSeek-Maid/layers/acc_right.png"
+    },
+    "antler_left": {
+      "file": "/characters/DeepSeek-Maid/layers/antler_left.png"
+    },
+    "arm_left": {
+      "file": "/characters/DeepSeek-Maid/layers/arm_left.png"
+    },
+    "arm_right": {
+      "file": "/characters/DeepSeek-Maid/layers/arm_right.png"
+    },
+    "back_hair": {
+      "file": "/characters/DeepSeek-Maid/layers/back_hair.png"
+    },
+    "body_base": {
+      "file": "/characters/DeepSeek-Maid/layers/body_base.png"
+    },
+    "ear_left": {
+      "file": "/characters/DeepSeek-Maid/layers/ear_left.png"
+    },
+    "ear_right": {
+      "file": "/characters/DeepSeek-Maid/layers/ear_right.png"
+    },
+    "eye_mask_left": {
+      "file": "/characters/DeepSeek-Maid/layers/eye_mask_left.png"
+    },
+    "eye_mask_right": {
+      "file": "/characters/DeepSeek-Maid/layers/eye_mask_right.png"
+    },
+    "eyelash_left": {
+      "file": "/characters/DeepSeek-Maid/layers/eyelash_left.png"
+    },
+    "eyelash_right": {
+      "file": "/characters/DeepSeek-Maid/layers/eyelash_right.png"
+    },
+    "eyelid_left": {
+      "file": "/characters/DeepSeek-Maid/layers/eyelid_left.png"
+    },
+    "eyelid_right": {
+      "file": "/characters/DeepSeek-Maid/layers/eyelid_right.png"
+    },
+    "hair_bangs": {
+      "file": "/characters/DeepSeek-Maid/layers/hair_bangs.png"
+    },
+    "hair_side_left": {
+      "file": "/characters/DeepSeek-Maid/layers/hair_side_left.png"
+    },
+    "hair_side_right": {
+      "file": "/characters/DeepSeek-Maid/layers/hair_side_right.png"
+    },
+    "head_sclera": {
+      "file": "/characters/DeepSeek-Maid/layers/head_sclera.png"
+    },
+    "iris_left": {
+      "file": "/characters/DeepSeek-Maid/layers/iris_left.png"
+    },
+    "iris_right": {
+      "file": "/characters/DeepSeek-Maid/layers/iris_right.png"
+    },
+    "mouth_closed": {
+      "file": "/characters/DeepSeek-Maid/layers/mouth_closed.png"
+    },
+    "tail": {
+      "file": "/characters/DeepSeek-Maid/layers/tail.png"
+    }
+  }
+}

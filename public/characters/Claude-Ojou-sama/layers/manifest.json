@@ -1,0 +1,62 @@
+{
+  "canvas": {
+    "width": 768,
+    "height": 1152
+  },
+  "layers": {
+    "acc_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/acc_right.png"
+    },
+    "arm_left": {
+      "file": "/characters/Claude-Ojou-sama/layers/arm_left.png"
+    },
+    "arm_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/arm_right.png"
+    },
+    "back_hair": {
+      "file": "/characters/Claude-Ojou-sama/layers/back_hair.png"
+    },
+    "body_base": {
+      "file": "/characters/Claude-Ojou-sama/layers/body_base.png"
+    },
+    "eye_mask_left": {
+      "file": "/characters/Claude-Ojou-sama/layers/eye_mask_left.png"
+    },
+    "eye_mask_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/eye_mask_right.png"
+    },
+    "eyelash_left": {
+      "file": "/characters/Claude-Ojou-sama/layers/eyelash_left.png"
+    },
+    "eyelash_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/eyelash_right.png"
+    },
+    "eyelid_left": {
+      "file": "/characters/Claude-Ojou-sama/layers/eyelid_left.png"
+    },
+    "eyelid_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/eyelid_right.png"
+    },
+    "hair_bangs": {
+      "file": "/characters/Claude-Ojou-sama/layers/hair_bangs.png"
+    },
+    "hair_side_left": {
+      "file": "/characters/Claude-Ojou-sama/layers/hair_side_left.png"
+    },
+    "hair_side_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/hair_side_right.png"
+    },
+    "head_sclera": {
+      "file": "/characters/Claude-Ojou-sama/layers/head_sclera.png"
+    },
+    "iris_left": {
+      "file": "/characters/Claude-Ojou-sama/layers/iris_left.png"
+    },
+    "iris_right": {
+      "file": "/characters/Claude-Ojou-sama/layers/iris_right.png"
+    },
+    "mouth_closed": {
+      "file": "/characters/Claude-Ojou-sama/layers/mouth_closed.png"
+    }
+  }
+}

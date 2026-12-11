@@ -1,0 +1,906 @@
+{
+  "$schema": "../character.schema.json",
+  "schemaVersion": 1,
+  "id": "DeepSeek-Maid",
+  "name": "DeepSeek女仆",
+  "subtitle": "DeepSeek女仆 · 15 独立层",
+  "description": "Nano Banana 3 纯品红零溢色拆解 · 12 表情 · WebGL2 海蓝长发飘动 & 2.5D 球面扭头",
+  "avatarUrl": "/characters/DeepSeek-Maid/avatar.png",
+  "assetBasePath": "/characters/DeepSeek-Maid/layers",
+  "assetVersion": "v=1",
+  "layerFiles": [
+    "tail",
+    "back_hair",
+    "body_base",
+    "arm_left",
+    "arm_right",
+    "ear_left",
+    "ear_right",
+    "antler_left",
+    "head_sclera",
+    "hair_bangs",
+    "hair_side_left",
+    "hair_side_right",
+    "eyelash_left",
+    "eyelash_right",
+    "eyelid_left",
+    "eyelid_right",
+    "iris_left",
+    "iris_right",
+    "eye_mask_left",
+    "eye_mask_right",
+    "mouth_closed",
+    "acc_left",
+    "acc_right"
+  ],
+  "canvas": {
+    "width": 768,
+    "height": 1152
+  },
+  "rig": {
+    "rootPivot": { "x": 384, "y": 1125 },
+    "floorShadow": { "x": 384, "y": 1130, "rx": 145, "ry": 20 },
+    "bodyPivot": { "x": 384, "y": 580 },
+    "neckPivot": { "x": 384, "y": 222 },
+    "headSphere": { "cx": 384, "cy": 148, "rx": 84, "ry": 82 },
+    "eyeLeft": { "cx": 356, "cy": 162, "clipX": 297, "clipY": 116, "rx": 20, "ry": 14 },
+    "eyeRight": { "cx": 409, "cy": 161, "clipX": 350, "clipY": 115, "rx": 20, "ry": 14 },
+    "browLeft": { "x": 355, "y": 138 },
+    "browRight": { "x": 410, "y": 138 },
+    "browColors": ["#4A78D0", "#2E54A8", "#1E3A7A"],
+    "mouth": { "x": 384, "y": 194 },
+    "blushLeft": { "x": 344, "y": 181 },
+    "blushRight": { "x": 422, "y": 181 },
+    "armLeftPivot": { "x": 318, "y": 292 },
+    "armRightPivot": { "x": 452, "y": 292 },
+    "earLeftPivot": { "x": 312, "y": 152 },
+    "earRightPivot": { "x": 454, "y": 150 },
+    "antlerLeftPivot": { "x": 384, "y": 66 },
+    "accLeftPivot": { "x": 306, "y": 140 },
+    "accRightPivot": { "x": 456, "y": 138 },
+    "tailPivot": { "x": 425, "y": 650 },
+    "dynamicEyes": true,
+    "parametricMouth": true,
+    "proceduralBrows": true
+  },
+  "layers": [
+    { "id": "tail", "label": "深蓝鲸鱼尾", "visible": true, "explode": [145, 55] },
+    { "id": "back_hair", "label": "海蓝波浪后发", "visible": true, "explode": [-145, -20] },
+    { "id": "body_base", "label": "深蓝女仆长裙", "visible": true, "explode": [0, 80] },
+    { "id": "arm_left", "label": "左手臂", "visible": true, "explode": [-135, 30] },
+    { "id": "arm_right", "label": "右手臂", "visible": true, "explode": [135, 30] },
+    { "id": "ear_left", "label": "左鲸鳍耳", "visible": true, "explode": [-135, -90] },
+    { "id": "ear_right", "label": "右鲸鳍耳", "visible": true, "explode": [135, -90] },
+    { "id": "antler_left", "label": "海蓝大呆毛", "visible": true, "explode": [0, -145] },
+    { "id": "head", "label": "头部与蕾丝头饰", "visible": true, "explode": [0, -45] },
+    { "id": "eyes", "label": "蓝宝石追踪眼瞳", "visible": true, "explode": [0, -18] },
+    { "id": "hair_bangs", "label": "前额刘海", "visible": true, "explode": [0, -100] },
+    { "id": "hair_side_left", "label": "左渐变鬓发", "visible": true, "explode": [-105, -25] },
+    { "id": "hair_side_right", "label": "右渐变鬓发", "visible": true, "explode": [105, -25] },
+    { "id": "acc_left", "label": "左青蓝蝴蝶结", "visible": true, "explode": [-155, -45] },
+    { "id": "acc_right", "label": "右青蓝蝴蝶结", "visible": true, "explode": [155, -45] }
+  ],
+  "hairMeshes": [
+    {
+      "id": "back_hair",
+      "x": 112,
+      "y": 48,
+      "w": 524,
+      "h": 536,
+      "cols": 18,
+      "rows": 22,
+      "rootPin": 0.22,
+      "windAmp": 32,
+      "liftAmp": 0.24,
+      "strandFreq": 4.8,
+      "vertFreq": 3.1,
+      "speed": 1.12,
+      "phaseOffset": 0.0,
+      "outerBoost": 0.56
+    },
+    {
+      "id": "head_face",
+      "x": 290,
+      "y": 32,
+      "w": 186,
+      "h": 194,
+      "cols": 20,
+      "rows": 20,
+      "rootPin": 0,
+      "windAmp": 0,
+      "liftAmp": 0,
+      "strandFreq": 0,
+      "vertFreq": 0,
+      "speed": 0,
+      "phaseOffset": 0,
+      "sphereHead": true,
+      "sphereZBias": 0.0
+    },
+    {
+      "id": "hair_bangs",
+      "x": 298,
+      "y": 52,
+      "w": 168,
+      "h": 150,
+      "cols": 14,
+      "rows": 14,
+      "rootPin": 0.34,
+      "windAmp": 10,
+      "liftAmp": 0.18,
+      "strandFreq": 6.2,
+      "vertFreq": 2.6,
+      "speed": 1.48,
+      "phaseOffset": 1.5,
+      "sphereHead": true,
+      "sphereZBias": 0.075
+    },
+    {
+      "id": "hair_side_left",
+      "x": 294,
+      "y": 114,
+      "w": 70,
+      "h": 188,
+      "cols": 10,
+      "rows": 16,
+      "rootPin": 0.18,
+      "windAmp": 16,
+      "liftAmp": 0.22,
+      "strandFreq": 4.2,
+      "vertFreq": 2.8,
+      "speed": 1.32,
+      "phaseOffset": 0.8,
+      "sphereHead": true,
+      "sphereZBias": 0.045
+    },
+    {
+      "id": "hair_side_right",
+      "x": 406,
+      "y": 114,
+      "w": 68,
+      "h": 188,
+      "cols": 10,
+      "rows": 16,
+      "rootPin": 0.18,
+      "windAmp": 16,
+      "liftAmp": 0.22,
+      "strandFreq": 4.2,
+      "vertFreq": 2.8,
+      "speed": 1.32,
+      "phaseOffset": 2.4,
+      "sphereHead": true,
+      "sphereZBias": 0.045
+    },
+    {
+      "id": "tail",
+      "x": 364,
+      "y": 530,
+      "w": 334,
+      "h": 248,
+      "cols": 12,
+      "rows": 14,
+      "rootPin": 0.20,
+      "windAmp": 14,
+      "liftAmp": 0.16,
+      "strandFreq": 2.4,
+      "vertFreq": 2.2,
+      "speed": 1.15,
+      "phaseOffset": 3.0,
+      "isTail": true
+    }
+  ],
+  "hitZones": [
+    { "zone": "acc_left", "label": "左青蓝蝴蝶结", "rects": [{ "x0": 270, "y0": 118, "x1": 324, "y1": 158 }] },
+    { "zone": "acc_right", "label": "右青蓝蝴蝶结", "rects": [{ "x0": 440, "y0": 118, "x1": 494, "y1": 158 }] },
+    { "zone": "antlers", "label": "海蓝大呆毛", "rects": [{ "x0": 288, "y0": 0, "x1": 405, "y1": 74 }] },
+    { "zone": "ear_left", "label": "左鲸鳍耳", "rects": [{ "x0": 240, "y0": 135, "x1": 320, "y1": 200 }] },
+    { "zone": "ear_right", "label": "右鲸鳍耳", "rects": [{ "x0": 445, "y0": 135, "x1": 525, "y1": 200 }] },
+    { "zone": "cheek", "label": "脸颊", "rects": [{ "x0": 328, "y0": 162, "x1": 440, "y1": 212 }] },
+    { "zone": "head", "label": "摸头区", "rects": [{ "x0": 308, "y0": 48, "x1": 458, "y1": 162 }] },
+    { "zone": "tail", "label": "深蓝鲸鱼尾", "rects": [{ "x0": 545, "y0": 540, "x1": 692, "y1": 765 }] },
+    {
+      "zone": "arms",
+      "label": "泡泡袖与双手",
+      "rects": [
+        { "x0": 125, "y0": 280, "x1": 330, "y1": 540 },
+        { "x0": 440, "y0": 280, "x1": 645, "y1": 540 }
+      ]
+    },
+    { "zone": "body", "label": "鲸鱼女仆裙", "rects": [{ "x0": 165, "y0": 225, "x1": 610, "y1": 1135 }] }
+  ],
+  "expressions": [
+    { "id": "default", "label": "😊 微笑常态" },
+    { "id": "happy", "label": "😆 开心大笑" },
+    { "id": "surprised", "label": "😮 惊讶" },
+    { "id": "confused", "label": "❓ 疑惑" },
+    { "id": "thinking", "label": "💭 深度思考" },
+    { "id": "smug", "label": "😏 得意" },
+    { "id": "shy", "label": "😳 害羞" },
+    { "id": "aggrieved", "label": "🥺 委屈" },
+    { "id": "sleepy", "label": "😴 困倦" },
+    { "id": "serious", "label": "😤 认真" },
+    { "id": "angry", "label": "💢 生气" },
+    { "id": "delighted", "label": "🤩 惊喜" }
+  ],
+  "expressionLabels": {
+    "default": "微笑（常态）",
+    "happy": "开心大笑",
+    "surprised": "惊讶",
+    "confused": "疑惑",
+    "thinking": "深度思考",
+    "smug": "得意",
+    "shy": "害羞",
+    "aggrieved": "委屈",
+    "sleepy": "困倦",
+    "serious": "认真",
+    "angry": "生气",
+    "delighted": "惊喜",
+    "wink": "俏皮眨眼"
+  },
+  "expressionLines": {
+    "default": "欢迎回来，主人~ DeepSeek女仆随时待命，今天想探索什么新知识呢？",
+    "happy": "哈哈~ 能帮上主人的忙，海蓝鲸鱼尾都要开心得拍出水花啦！",
+    "surprised": "咦？！这组推理结果居然超出了我的预期范围！",
+    "confused": "嗯？这条指令好像有一点点歧义，容我仔细推演一下~",
+    "thinking": "正在开启深度思考模式……思维链展开中，请稍候片刻♪",
+    "smug": "哼哼~ 一次推理全部命中，这可是深海小鲸鱼的实力哟！",
+    "shy": "呜、主人请别靠这么近盯着我看啦，散热模块都要过热了……",
+    "aggrieved": "呜呜……算力有点低落，需要主人摸摸头充一下电……",
+    "sleepy": "哈啊……进入低功耗待机模式……Zzz",
+    "serious": "明白！已切换至高精度专注模式，保证完美完成任务！",
+    "angry": "哼！再乱戳我的呆毛，我就要把你的代码缩进全改成 Tab 咯！",
+    "delighted": "哇塞！！太精彩了，眼里都在闪烁蓝宝石星光啦！"
+  },
+  "actions": [
+    { "id": "wave", "label": "👋 优雅行礼挥手" },
+    { "id": "jump", "label": "🌟 开心轻跳" },
+    { "id": "tail", "label": "🐋 摆动鲸鱼尾" },
+    { "id": "bell", "label": "🎀 轻晃蝴蝶结" },
+    { "id": "headpat", "label": "💕 摸摸头" },
+    { "id": "ears", "label": "🐾 抖动鲸鳍耳" }
+  ],
+  "dialogues": {
+    "welcome": {
+      "tag": "初次见面",
+      "lines": [
+        "欢迎回来，主人~ 我是 DeepSeek女仆！试试左侧的 12 种表情、深度思考模式，或者开启本地摄像头面捕吧~"
+      ]
+    },
+    "camera_on": {
+      "tag": "摄像头面捕已开启",
+      "lines": [
+        "视觉传感器已连接！试着扭扭头、单眼眨眼或开口说话，我会实时同步你的表情哦~"
+      ]
+    },
+    "camera_cal": {
+      "tag": "姿态已归零",
+      "lines": ["已校准正中基准姿态，现在每一次点头与转头都会丝滑自然~"]
+    },
+    "antlers": {
+      "tag": "海蓝大呆毛",
+      "lines": [
+        "呀！头顶的呆毛是接收深度思考信号的天线，不能随便拽哦~",
+        "弹弹弹~ 主人是不是觉得这根海蓝呆毛很解压呀？"
+      ]
+    },
+    "head": {
+      "tag": "摸摸头",
+      "lines": [
+        "嘿嘿~ 主人的摸头比满载 GPU 还要温暖呢~",
+        "呼呼~ 被夸奖后思维链运行得更顺畅啦！"
+      ]
+    },
+    "headpat_rub": {
+      "tag": "持续摸头中",
+      "lines": [
+        "唔嗯~ 好温柔呀，再多摸一会儿嘛~ ♥",
+        "幸福度参数已拉满，深海小鲸鱼要融化啦~"
+      ]
+    },
+    "ear_left": {
+      "tag": "左鲸鳍耳",
+      "lines": [
+        "呀！左边的鲸鳍耳软软的很敏感呢~",
+        "抖抖~ 这是用来捕捉深海微弱回声的精密接收器哦！"
+      ]
+    },
+    "ear_right": {
+      "tag": "右鲸鳍耳",
+      "lines": [
+        "唔哇！右耳被戳到了，会害羞的啦~ >_<",
+        "轻轻顺一下耳缘的白毛就好，别捏耳尖哦~"
+      ]
+    },
+    "acc_left": {
+      "tag": "青蓝蝴蝶结",
+      "lines": [
+        "叮~ 这只青蓝色的蝴蝶结和我的渐变发尾是不是超搭？",
+        "早上认真系好的蝴蝶结，要帮我保持端正哦♪"
+      ]
+    },
+    "acc_right": {
+      "tag": "青蓝蝴蝶结",
+      "lines": [
+        "右边的蝴蝶结也亮晶晶的，女仆的仪容仪表满分！",
+        "轻晃一下，把好运都传递给主人~"
+      ]
+    },
+    "cheek": {
+      "tag": "戳脸颊",
+      "lines": [
+        "噗~ 主人怎么突然捏人家的脸蛋啦！",
+        "呜哇，脸颊红温警告已触发！"
+      ]
+    },
+    "tail": {
+      "tag": "深蓝鲸鱼尾",
+      "lines": [
+        "哗啦~ 光滑的深蓝鲸鱼尾摆起来是不是优雅又治愈？",
+        "开心的时候尾巴会忍不住轻轻拍打节拍哦~"
+      ]
+    },
+    "arms": {
+      "tag": "女仆泡泡袖",
+      "lines": [
+        "向主人行礼~ 今天也有认真把蕾丝袖口熨烫平整哦！",
+        "需要我帮你倒一杯红茶，还是陪你一起 Debug 呢？"
+      ]
+    },
+    "body": {
+      "tag": "鲸鱼女仆裙",
+      "lines": [
+        "哒哒~ 围裙右下角还绣着我最喜欢的小鲸鱼徽章呢！",
+        "裙摆上的金色星纹在光下会闪闪发光哦~"
+      ]
+    }
+  },
+  "defaultWind": {
+    "strength": 0.72,
+    "dir": "auto"
+  },
+  "defaultTheme": "theme-studio",
+  "locales": {
+    "en": {
+      "name": "DeepSeek-Maid",
+      "subtitle": "DeepSeek-Maid · 15 Layers",
+      "description": "Nano Banana 3 Pure Magenta Matting · 12 Expressions · WebGL2 Flowing Blue Hair & 2.5D Head Turn",
+      "layerLabels": {
+        "tail": "Navy Whale Tail",
+        "back_hair": "Wavy Blue Back Hair",
+        "body_base": "Whale Maid Dress",
+        "arm_left": "Left Arm",
+        "arm_right": "Right Arm",
+        "ear_left": "Left Whale-Fin Ear",
+        "ear_right": "Right Whale-Fin Ear",
+        "antler_left": "Blue Ahoge",
+        "head": "Head & Lace Headband",
+        "eyes": "Sapphire Tracking Eyes",
+        "hair_bangs": "Front Bangs",
+        "hair_side_left": "Left Cyan Lock",
+        "hair_side_right": "Right Cyan Lock",
+        "acc_left": "Left Cyan Bow",
+        "acc_right": "Right Cyan Bow"
+      },
+      "hitZoneLabels": {
+        "acc_left": "Left Cyan Bow",
+        "acc_right": "Right Cyan Bow",
+        "antlers": "Blue Ahoge",
+        "ear_left": "Left Whale-Fin Ear",
+        "ear_right": "Right Whale-Fin Ear",
+        "cheek": "Cheek",
+        "head": "Headpat Zone",
+        "tail": "Navy Whale Tail",
+        "arms": "Puff Sleeves",
+        "body": "Whale Maid Dress"
+      },
+      "expressionButtons": {
+        "default": "😊 Smile",
+        "happy": "😆 Laugh",
+        "surprised": "😮 Surprised",
+        "confused": "❓ Confused",
+        "thinking": "💭 Deep Think",
+        "smug": "😏 Smug",
+        "shy": "😳 Shy",
+        "aggrieved": "🥺 Pout",
+        "sleepy": "😴 Sleepy",
+        "serious": "😤 Serious",
+        "angry": "💢 Angry",
+        "delighted": "🤩 Delighted",
+        "wink": "😉 Wink"
+      },
+      "expressionLabels": {
+        "default": "Smile (Default)",
+        "happy": "Big Laugh",
+        "surprised": "Surprised",
+        "confused": "Confused",
+        "thinking": "Deep Thinking",
+        "smug": "Smug",
+        "shy": "Shy",
+        "aggrieved": "Pouty",
+        "sleepy": "Sleepy",
+        "serious": "Serious",
+        "angry": "Angry",
+        "delighted": "Delighted",
+        "wink": "Playful Wink"
+      },
+      "expressionLines": {
+        "default": "Welcome back, Master~ DeepSeek-Maid is ready! What shall we explore today?",
+        "happy": "Haha~ Helping you makes my whale tail want to splash with joy!",
+        "surprised": "Whoa?! That inference result completely exceeded my expectations!",
+        "confused": "Hmm? That prompt seems slightly ambiguous — let me reason through it~",
+        "thinking": "Engaging Deep Thinking mode... unfolding chain of thought ♪",
+        "smug": "Heh~ Zero-shot perfection! That's deep-sea whale power for you!",
+        "shy": "W-wait, Master, don't stare so closely — my thermal sensors are overheating...",
+        "aggrieved": "Sniff... compute morale is low, I need headpats to recharge...",
+        "sleepy": "Yaaawn... entering low-power standby mode... Zzz",
+        "serious": "Understood! High-precision focus mode engaged!",
+        "angry": "Hmph! Keep pulling my ahoge and I'll turn all your spaces into tabs!",
+        "delighted": "Woooow!! Brilliant — my sapphire eyes are literally sparkling!"
+      },
+      "actionButtons": {
+        "wave": "👋 Graceful Wave",
+        "jump": "🌟 Happy Hop",
+        "tail": "🐋 Swish Tail",
+        "bell": "🎀 Flutter Bows",
+        "headpat": "💕 Headpat",
+        "ears": "🐾 Twitch Ears"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "Welcome",
+          "lines": [
+            "Welcome back, Master~ I'm DeepSeek-Maid! Try the 12 expressions on the left or turn on webcam face tracking!"
+          ]
+        },
+        "camera_on": {
+          "tag": "Face Cam Active",
+          "lines": [
+            "Visual sensors online! Turn your head, wink, or speak — I'll mirror you live~"
+          ]
+        },
+        "camera_cal": {
+          "tag": "Recentered",
+          "lines": ["Neutral pose calibrated! Every nod and head turn will feel silky smooth~"]
+        },
+        "antlers": {
+          "tag": "Blue Ahoge",
+          "lines": [
+            "Eep! My ahoge is my Deep Thinking antenna — please don't tug it~",
+            "Boing boing~ Is bouncing my ahoge really that satisfying?"
+          ]
+        },
+        "head": {
+          "tag": "Headpat",
+          "lines": [
+            "Hehe~ Your headpats are warmer than a full GPU cluster~",
+            "Purr~ Praise makes my reasoning run even smoother!"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "Patting...",
+          "lines": [
+            "Mmmm~ So gentle... a little longer please~ ♥",
+            "Happiness parameter maxed out — this little whale maid is melting~"
+          ]
+        },
+        "ear_left": {
+          "tag": "Left Whale Ear",
+          "lines": [
+            "Yip! My fluffy left whale-fin ear is super sensitive~",
+            "Twitch~ These ears are precision sonar dishes for deep-sea echoes!"
+          ]
+        },
+        "ear_right": {
+          "tag": "Right Whale Ear",
+          "lines": [
+            "Wah! You poked my right ear — that tickles~ >_<",
+            "Gentle brushing only, no pinching the tips!"
+          ]
+        },
+        "acc_left": {
+          "tag": "Cyan Bow",
+          "lines": [
+            "These cyan bows match my gradient hair tips so well, right?",
+            "I tied them extra neatly this morning ♪"
+          ]
+        },
+        "acc_right": {
+          "tag": "Cyan Bow",
+          "lines": [
+            "Right ribbon looking sharp — 100% maid presentation!",
+            "A little flutter to bring you good luck today~"
+          ]
+        },
+        "cheek": {
+          "tag": "Cheek Poke",
+          "lines": [
+            "Pff~ Why are you poking my cheeks all of a sudden?",
+            "Thermal blush alert triggered!"
+          ]
+        },
+        "tail": {
+          "tag": "Whale Tail",
+          "lines": [
+            "Swish~ Isn't my glossy navy whale tail super soothing to watch?",
+            "When I'm happy it swishes right on beat~"
+          ]
+        },
+        "arms": {
+          "tag": "Puff Sleeves",
+          "lines": [
+            "At your service~ Even my ruffled cuffs are freshly pressed!",
+            "Would you like black tea, or shall we debug together?"
+          ]
+        },
+        "body": {
+          "tag": "Whale Maid Dress",
+          "lines": [
+            "Ta-da~ Notice the cute embroidered blue whale badge on my apron!",
+            "The golden starlight trim sparkles whenever I move~"
+          ]
+        }
+      }
+    },
+    "ja": {
+      "name": "DeepSeekメイド",
+      "subtitle": "DeepSeekメイド · 15 独立レイヤー",
+      "description": "Nano Banana 3 マゼンタ無滲み分解 · 12 表情 · WebGL2 青ロング髪揺れ＆2.5D 首振り",
+      "layerLabels": {
+        "tail": "紺色クジラ尻尾",
+        "back_hair": "オーシャンウェーブ後ろ髪",
+        "body_base": "クジラメイドドレス",
+        "arm_left": "左腕",
+        "arm_right": "右腕",
+        "ear_left": "左クジラヒレ耳",
+        "ear_right": "右クジラヒレ耳",
+        "antler_left": "オーシャンアホ毛",
+        "head": "頭部＆レースカチューシャ",
+        "eyes": "サファイア追従アイ",
+        "hair_bangs": "前髪",
+        "hair_side_left": "左シアン横髪",
+        "hair_side_right": "右シアン横髪",
+        "acc_left": "左シアンリボン",
+        "acc_right": "右シアンリボン"
+      },
+      "hitZoneLabels": {
+        "acc_left": "左シアンリボン",
+        "acc_right": "右シアンリボン",
+        "antlers": "オーシャンアホ毛",
+        "ear_left": "左クジラ耳",
+        "ear_right": "右クジラ耳",
+        "cheek": "ほっぺ",
+        "head": "なでなでゾーン",
+        "tail": "紺色クジラ尻尾",
+        "arms": "パフスリーブ＆両手",
+        "body": "クジラメイドドレス"
+      },
+      "expressionButtons": {
+        "default": "😊 微笑み",
+        "happy": "😆 大笑い",
+        "surprised": "😮 驚き",
+        "confused": "❓ 疑問",
+        "thinking": "💭 深く思考",
+        "smug": "😏 ドヤ顔",
+        "shy": "😳 照れ",
+        "aggrieved": "🥺 しょんぼり",
+        "sleepy": "😴 眠い",
+        "serious": "😤 真剣",
+        "angry": "💢 おこ",
+        "delighted": "🤩 大喜び",
+        "wink": "😉 ウインク"
+      },
+      "expressionLabels": {
+        "default": "微笑み（標準）",
+        "happy": "大笑い",
+        "surprised": "驚き",
+        "confused": "疑問",
+        "thinking": "深く思考中",
+        "smug": "ドヤ顔",
+        "shy": "照れ",
+        "aggrieved": "しょんぼり",
+        "sleepy": "眠い",
+        "serious": "真剣",
+        "angry": "おこ",
+        "delighted": "大喜び",
+        "wink": "ウインク"
+      },
+      "expressionLines": {
+        "default": "おかえりなさいませ、ご主人様〜 DeepSeekメイド、いつでも待機中です！ 今日は何を探求しましょうか？",
+        "happy": "あはは〜 ご主人様のお役に立てて、クジラの尻尾まで嬉しくて跳ねちゃいます！",
+        "surprised": "えっ？！ この推論結果、予想レンジを大きく超えていますよ！",
+        "confused": "んー？ プロンプトに少し曖昧さがあるようです、じっくり検証してみますね〜",
+        "thinking": "ディープシンキングモード起動中…思考の連鎖を展開しています♪",
+        "smug": "ふふん〜 一発推論で完全命中！ 深海クジラメイドの実力ですよっ！",
+        "shy": "う、ご主人様、そんな至近距離で見つめられると冷却システムが過熱しちゃいます…",
+        "aggrieved": "うぅ…演算モチベが低下中です…なでなでで充電してほしいです…",
+        "sleepy": "ふぁあ…省電力スタンバイモードに移行します…Zzz",
+        "serious": "承知いたしました！ 高精度フォーカスモードへ切り替え、完璧に遂行します！",
+        "angry": "ぷんっ！ アホ毛を引っ張り続けると、コードのインデントを全部タブに変換しちゃいますよ！",
+        "delighted": "わぁぁ！！ 素晴らしいです、サファイアの瞳が星みたいに輝いちゃいます！"
+      },
+      "actionButtons": {
+        "wave": "👋 優雅にお手振り",
+        "jump": "🌟 軽やかジャンプ",
+        "tail": "🐋 クジラ尻尾ゆらゆら",
+        "bell": "🎀 リボン揺らし",
+        "headpat": "💕 なでなで",
+        "ears": "🐾 ヒレ耳ぴくぴく"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "はじめまして",
+          "lines": [
+            "おかえりなさいませ、ご主人様〜 DeepSeekメイドです！ 左の 12 種類の表情やディープシンキング、カメラ顔トラッキングもぜひお試しください〜"
+          ]
+        },
+        "camera_on": {
+          "tag": "顔トラッキング ON",
+          "lines": [
+            "視覚センサー接続完了！ 首を傾げたりウインクしたり話しかけると、リアルタイムで同期しますよ〜"
+          ]
+        },
+        "camera_cal": {
+          "tag": "正面リセット",
+          "lines": ["ニュートラル姿勢をキャリブレーションしました！ うなずきも首振りも滑らかです〜"]
+        },
+        "antlers": {
+          "tag": "オーシャンアホ毛",
+          "lines": [
+            "きゃっ！ 頭頂部のアホ毛はディープシンキング受信アンテナなので引っ張らないで〜",
+            "ぴょんぴょん〜 青いアホ毛が跳ねるの、そんなに楽しいですか？"
+          ]
+        },
+        "head": {
+          "tag": "なでなで",
+          "lines": [
+            "えへへ〜 ご主人様のなでなではフル稼働 GPU より温かいです〜",
+            "ふふっ〜 褒められると思考チェーンの回転がさらにスムーズになります！"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "なでなで中…",
+          "lines": [
+            "んぅ〜 とても優しいですね…もう少しだけお願いします〜 ♥",
+            "幸福度パラメータが最大値に達しました、とろけちゃいます〜"
+          ]
+        },
+        "ear_left": {
+          "tag": "左クジラ耳",
+          "lines": [
+            "ひゃっ！ 左のクジラヒレ耳はふわふわで敏感なんです〜",
+            "ぴくっ〜 深海の微かな反響を捉える精密ソナーなんですよ！"
+          ]
+        },
+        "ear_right": {
+          "tag": "右クジラ耳",
+          "lines": [
+            "うわっ！ 右耳くすぐったいです、つんつんしないで〜 >_<",
+            "白いふさふさ部分をやさしく撫でるだけにしてくださいね〜"
+          ]
+        },
+        "acc_left": {
+          "tag": "シアンリボン",
+          "lines": [
+            "このシアンブルーのリボン、グラデーション毛先にぴったりですよね？",
+            "今朝きれいに結んだので崩さないでくださいね♪"
+          ]
+        },
+        "acc_right": {
+          "tag": "シアンリボン",
+          "lines": [
+            "右のリボンもキラッと完璧、メイドの身だしなみは 100 点満点です！",
+            "ふわりと揺れて、ご主人様に幸運を届けます〜"
+          ]
+        },
+        "cheek": {
+          "tag": "ほっぺツンツン",
+          "lines": [
+            "ぷっ〜 急にほっぺをつんつんされるなんて！",
+            "ほっぺ赤面アラートが発動しました！"
+          ]
+        },
+        "tail": {
+          "tag": "紺色クジラ尻尾",
+          "lines": [
+            "ゆらり〜 ツヤツヤの紺色クジラ尻尾、優雅で癒されますよね？",
+            "嬉しいときは自然とリズムを刻んで揺れちゃうんです〜"
+          ]
+        },
+        "arms": {
+          "tag": "パフスリーブ",
+          "lines": [
+            "ご主人様にご挨拶〜 レースの袖口もしっかりアイロン済みです！",
+            "紅茶をお淹れしましょうか、それとも一緒にデバッグしましょうか？"
+          ]
+        },
+        "body": {
+          "tag": "クジラメイドドレス",
+          "lines": [
+            "じゃーん〜 エプロンの右下にはお気に入りのクジラ刺繍が入ってるんですよ！",
+            "裾の金色の星模様が動くたびにきらめきます〜"
+          ]
+        }
+      }
+    },
+    "ko": {
+      "name": "DeepSeek 메이드",
+      "subtitle": "DeepSeek 메이드 · 15 독립 레이어",
+      "description": "Nano Banana 3 마젠타 무번짐 분해 · 12가지 표정 · WebGL2 블루 웨이브 헤어 & 2.5D 고개 회전",
+      "layerLabels": {
+        "tail": "네이비 고래 꼬리",
+        "back_hair": "오션 웨이브 뒷머리",
+        "body_base": "고래 메이드 드레스",
+        "arm_left": "왼팔",
+        "arm_right": "오른팔",
+        "ear_left": "왼쪽 고래지느러미 귀",
+        "ear_right": "오른쪽 고래지느러미 귀",
+        "antler_left": "오션 바보털",
+        "head": "머리 & 레이스 머리띠",
+        "eyes": "사파이어 추적 눈동자",
+        "hair_bangs": "앞머리",
+        "hair_side_left": "왼쪽 시안 옆머리",
+        "hair_side_right": "오른쪽 시안 옆머리",
+        "acc_left": "왼쪽 시안 리본",
+        "acc_right": "오른쪽 시안 리본"
+      },
+      "hitZoneLabels": {
+        "acc_left": "왼쪽 시안 리본",
+        "acc_right": "오른쪽 시안 리본",
+        "antlers": "오션 바보털",
+        "ear_left": "왼쪽 고래 귀",
+        "ear_right": "오른쪽 고래 귀",
+        "cheek": "볼",
+        "head": "쓰다듬기 구역",
+        "tail": "네이비 고래 꼬리",
+        "arms": "퍼프 소매 & 양손",
+        "body": "고래 메이드 드레스"
+      },
+      "expressionButtons": {
+        "default": "😊 미소",
+        "happy": "😆 활짝 웃음",
+        "surprised": "😮 놀람",
+        "confused": "❓ 의아함",
+        "thinking": "💭 깊이 생각",
+        "smug": "😏 으쓱",
+        "shy": "😳 부끄럼",
+        "aggrieved": "🥺 시무룩",
+        "sleepy": "😴 졸림",
+        "serious": "😤 진지함",
+        "angry": "💢 화남",
+        "delighted": "🤩 감격",
+        "wink": "😉 윙크"
+      },
+      "expressionLabels": {
+        "default": "미소 (기본)",
+        "happy": "활짝 웃음",
+        "surprised": "놀람",
+        "confused": "의아함",
+        "thinking": "깊이 생각 중",
+        "smug": "으쓱",
+        "shy": "부끄럼",
+        "aggrieved": "시무룩",
+        "sleepy": "졸림",
+        "serious": "진지함",
+        "angry": "화남",
+        "delighted": "감격",
+        "wink": "상큼 윙크"
+      },
+      "expressionLines": {
+        "default": "어서 오세요, 주인님~ DeepSeek 메이드 언제든 대기 중이에요! 오늘은 어떤 지식을 탐험해 볼까요?",
+        "happy": "하하~ 주인님께 도움이 돼서 고래 꼬리까지 신나게 물보라를 칠 것 같아요!",
+        "surprised": "어엇?! 이 추론 결과, 예상 범위를 완전히 뛰어넘었는데요!",
+        "confused": "음? 명령에 살짝 모호한 부분이 있네요, 차분히 추론해 볼게요~",
+        "thinking": "딥 싱킹 모드 가동 중… 사고의 연쇄를 펼치고 있어요♪",
+        "smug": "흥흥~ 단번에 완벽 추론! 심해 고래 메이드의 실력이랍니다!",
+        "shy": "으, 주인님 그렇게 가까이서 바라보시면 냉각 모듈이 과열된단 말이에요…",
+        "aggrieved": "훌쩍… 연산 의욕이 떨어졌어요, 주인님 쓰다듬기로 충전이 필요해요…",
+        "sleepy": "하아암… 저전력 대기 모드로 전환할게요… Zzz",
+        "serious": "알겠습니다! 고정밀 집중 모드로 전환해 완벽하게 수행할게요!",
+        "angry": "흥! 자꾸 바보털 잡아당기시면 코드 들여쓰기를 전부 탭으로 바꿔버릴 거예요!",
+        "delighted": "우와아!! 정말 멋져요, 사파이어 눈동자에 별빛이 반짝반짝 빛나요!"
+      },
+      "actionButtons": {
+        "wave": "👋 우아하게 손 흔들기",
+        "jump": "🌟 가볍게 폴짝",
+        "tail": "🐋 고래 꼬리 살랑",
+        "bell": "🎀 리본 흔들기",
+        "headpat": "💕 쓰다듬기",
+        "ears": "🐾 고래 귀 쫑긋"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "반가워요",
+          "lines": [
+            "어서 오세요, 주인님~ 저는 DeepSeek 메이드예요! 왼쪽의 12가지 표정과 깊이 생각 모드, 웹캠 얼굴 추적을 체험해 보세요~"
+          ]
+        },
+        "camera_on": {
+          "tag": "얼굴 추적 켜짐",
+          "lines": [
+            "비전 센서 연결 완료! 고개를 돌리거나 윙크하고 말씀하시면 실시간으로 표정을 따라 움직일게요~"
+          ]
+        },
+        "camera_cal": {
+          "tag": "정면 초기화",
+          "lines": ["정면 기준 자세를 보정했어요! 이제 고개 끄덕임과 회전이 더욱 부드러워요~"]
+        },
+        "antlers": {
+          "tag": "오션 바보털",
+          "lines": [
+            "꺅! 머리 위 바보털은 딥 싱킹 신호를 수신하는 안테나라서 당기시면 안 돼요~",
+            "통통~ 파란 바보털이 튀어 오르는 게 그렇게 힐링되시나요?"
+          ]
+        },
+        "head": {
+          "tag": "쓰다듬기",
+          "lines": [
+            "헤헤~ 주인님 손길은 풀로드 GPU보다 훨씬 따뜻해요~",
+            "후후~ 칭찬받으니까 사고의 연쇄가 더 매끄럽게 돌아가요!"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "쓰다듬는 중...",
+          "lines": [
+            "으응~ 너무 다정해요, 조금만 더 쓰다듬어 주세요~ ♥",
+            "행복도 파라미터가 최대치에 도달했어요, 심해 고래 메이드 녹아내려요~"
+          ]
+        },
+        "ear_left": {
+          "tag": "왼쪽 고래 귀",
+          "lines": [
+            "앗! 왼쪽 고래지느러미 귀는 보드랍고 민감해요~",
+            "쫑긋~ 심해의 미세한 메아리를 포착하는 정밀 소나랍니다!"
+          ]
+        },
+        "ear_right": {
+          "tag": "오른쪽 고래 귀",
+          "lines": [
+            "으악! 오른쪽 귀 간지러워요, 찌르지 마세요~ >_<",
+            "가장자리 하얀 털만 살살 쓰다듬어 주세요~"
+          ]
+        },
+        "acc_left": {
+          "tag": "시안 리본",
+          "lines": [
+            "이 시안 블루 리본, 그라데이션 머리끝이랑 정말 잘 어울리죠?",
+            "아침에 정성스레 묶어 둔 리본이니 예쁘게 지켜 주세요♪"
+          ]
+        },
+        "acc_right": {
+          "tag": "시안 리본",
+          "lines": [
+            "오른쪽 리본도 반짝반짝, 메이드의 단정함은 100점 만점이에요!",
+            "살랑 흔들며 주인님께 행운을 전해드릴게요~"
+          ]
+        },
+        "cheek": {
+          "tag": "볼 콕콕",
+          "lines": [
+            "푸핫~ 갑자기 볼을 콕 찌르시면 어떡해요!",
+            "볼 발그레 열감 경보가 작동했어요!"
+          ]
+        },
+        "tail": {
+          "tag": "네이비 고래 꼬리",
+          "lines": [
+            "살랑~ 매끈한 네이비 고래 꼬리가 흔들리는 모습, 우아하고 힐링되죠?",
+            "기분 좋을 땐 저절로 리듬에 맞춰 살랑살랑 움직인답니다~"
+          ]
+        },
+        "arms": {
+          "tag": "메이드 퍼프 소매",
+          "lines": [
+            "주인님께 인사드립니다~ 레이스 소매도 반듯하게 다려 두었어요!",
+            "따뜻한 홍차를 내어드릴까요, 아니면 같이 디버깅해 볼까요?"
+          ]
+        },
+        "body": {
+          "tag": "고래 메이드 드레스",
+          "lines": [
+            "짠~ 앞치마 오른쪽 아래에 제가 제일 좋아하는 아기 고래 자수가 새겨져 있어요!",
+            "치맛단의 황금 별빛 무늬가 움직일 때마다 반짝반짝 빛난답니다~"
+          ]
+        }
+      }
+    }
+  }
+}

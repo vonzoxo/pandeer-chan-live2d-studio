@@ -1,0 +1,31 @@
+﻿{
+  "canvas": { "width": 864, "height": 1152 },
+  "layers": {
+    "tail": { "file": "/characters/Pandeer-chan-Q/layers/tail.png", "bbox": { "x": 464, "y": 699, "w": 248, "h": 303 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "back_hair": { "file": "/characters/Pandeer-chan-Q/layers/back_hair.png", "bbox": { "x": 149, "y": 148, "w": 582, "h": 669 }, "align": { "dx": 1.00, "dy": -1.00, "scale": 1.0000 } },
+    "body_base": { "file": "/characters/Pandeer-chan-Q/layers/body_base.png", "bbox": { "x": 293, "y": 501, "w": 295, "h": 618 }, "align": { "dx": 1.00, "dy": 0.00, "scale": 1.0000 } },
+    "bag": { "file": "/characters/Pandeer-chan-Q/layers/bag.png", "bbox": { "x": 201, "y": 720, "w": 154, "h": 183 }, "align": { "dx": 1.00, "dy": 0.00, "scale": 1.0000 } },
+    "arm_left": { "file": "/characters/Pandeer-chan-Q/layers/arm_left.png", "bbox": { "x": 253, "y": 570, "w": 128, "h": 246 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 0.9950 } },
+    "arm_right": { "file": "/characters/Pandeer-chan-Q/layers/arm_right.png", "bbox": { "x": 499, "y": 570, "w": 126, "h": 246 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "ear_left": { "file": "/characters/Pandeer-chan-Q/layers/ear_left.png", "bbox": { "x": 181, "y": 149, "w": 165, "h": 204 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 0.9900 } },
+    "ear_right": { "file": "/characters/Pandeer-chan-Q/layers/ear_right.png", "bbox": { "x": 518, "y": 144, "w": 164, "h": 207 }, "align": { "dx": 0.00, "dy": 1.00, "scale": 1.0000 } },
+    "antler_left": { "file": "/characters/Pandeer-chan-Q/layers/antler_left.png", "bbox": { "x": 226, "y": 21, "w": 176, "h": 175 }, "align": { "dx": 1.00, "dy": -28.00, "scale": 1.0000 } },
+    "antler_right": { "file": "/characters/Pandeer-chan-Q/layers/antler_right.png", "bbox": { "x": 464, "y": 21, "w": 173, "h": 174 }, "align": { "dx": 1.00, "dy": -28.00, "scale": 1.0000 } },
+    "head_sclera": { "file": "/characters/Pandeer-chan-Q/layers/head_sclera.png", "bbox": { "x": 247, "y": 149, "w": 371, "h": 381 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "hair_bangs": { "file": "/characters/Pandeer-chan-Q/layers/hair_bangs.png", "bbox": { "x": 340, "y": 169, "w": 198, "h": 237 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "hair_side_left": { "file": "/characters/Pandeer-chan-Q/layers/hair_side_left.png", "bbox": { "x": 272, "y": 229, "w": 95, "h": 238 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "hair_side_right": { "file": "/characters/Pandeer-chan-Q/layers/hair_side_right.png", "bbox": { "x": 510, "y": 229, "w": 97, "h": 269 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "eyelash_left": { "file": "/characters/Pandeer-chan-Q/layers/eyelash_left.png", "bbox": { "x": 306, "y": 379, "w": 94, "h": 57 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "eyelash_right": { "file": "/characters/Pandeer-chan-Q/layers/eyelash_right.png", "bbox": { "x": 480, "y": 379, "w": 93, "h": 52 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "eyelid_left": { "file": "/characters/Pandeer-chan-Q/layers/eyelid_left.png", "bbox": { "x": 326, "y": 392, "w": 85, "h": 61 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "eyelid_right": { "file": "/characters/Pandeer-chan-Q/layers/eyelid_right.png", "bbox": { "x": 468, "y": 392, "w": 85, "h": 61 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "iris_left": { "file": "/characters/Pandeer-chan-Q/layers/iris_left.png", "bbox": { "x": 341, "y": 395, "w": 56, "h": 51 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "iris_right": { "file": "/characters/Pandeer-chan-Q/layers/iris_right.png", "bbox": { "x": 480, "y": 399, "w": 58, "h": 47 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "eye_mask_left": { "file": "/characters/Pandeer-chan-Q/layers/eye_mask_left.png", "bbox": { "x": 337, "y": 402, "w": 62, "h": 44 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "eye_mask_right": { "file": "/characters/Pandeer-chan-Q/layers/eye_mask_right.png", "bbox": { "x": 479, "y": 402, "w": 63, "h": 43 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "mouth_closed": { "file": "/characters/Pandeer-chan-Q/layers/mouth_closed.png", "bbox": { "x": 412, "y": 476, "w": 53, "h": 8 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } },
+    "acc_left": { "file": "/characters/Pandeer-chan-Q/layers/acc_left.png", "bbox": { "x": 173, "y": 248, "w": 148, "h": 238 }, "align": { "dx": 1.00, "dy": 0.00, "scale": 1.0000 } },
+    "acc_right": { "file": "/characters/Pandeer-chan-Q/layers/acc_right.png", "bbox": { "x": 584, "y": 278, "w": 123, "h": 208 }, "align": { "dx": 0.00, "dy": 0.00, "scale": 1.0000 } }
+  }
+}
+

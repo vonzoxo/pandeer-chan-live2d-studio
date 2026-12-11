@@ -1,0 +1,987 @@
+{
+  "$schema": "../character.schema.json",
+  "schemaVersion": 1,
+  "id": "Pandeer-chan-Q",
+  "name": "Q版-潘迪酱",
+  "subtitle": "Q版-潘迪酱 · 17 独立层",
+  "description": "Nano Banana 3 多图层拆分 · 12 表情 · WebGL2 飘逸发丝 & 2.5D 球面扭头",
+  "avatarUrl": "/characters/Pandeer-chan-Q/avatar.png",
+  "assetBasePath": "/characters/Pandeer-chan-Q/layers",
+  "assetVersion": "v=25",
+  "layerFiles": [
+    "tail",
+    "back_hair",
+    "body_base",
+    "bag",
+    "arm_left",
+    "arm_right",
+    "ear_left",
+    "ear_right",
+    "antler_left",
+    "antler_right",
+    "head_sclera",
+    "hair_bangs",
+    "hair_side_left",
+    "hair_side_right",
+    "eyelash_left",
+    "eyelash_right",
+    "eyelid_left",
+    "eyelid_right",
+    "iris_left",
+    "iris_right",
+    "eye_mask_left",
+    "eye_mask_right",
+    "mouth_closed",
+    "acc_left",
+    "acc_right"
+  ],
+  "canvas": {
+    "width": 864,
+    "height": 1152
+  },
+  "rig": {
+    "rootPivot": { "x": 432, "y": 1110 },
+    "floorShadow": { "x": 432, "y": 1114, "rx": 165, "ry": 24 },
+    "bodyPivot": { "x": 432, "y": 830 },
+    "neckPivot": { "x": 432, "y": 526 },
+    "headSphere": { "cx": 436, "cy": 376, "rx": 182, "ry": 180 },
+    "eyeLeft": { "cx": 369, "cy": 422, "clipX": 310, "clipY": 376, "rx": 46, "ry": 34 },
+    "eyeRight": { "cx": 510, "cy": 422, "clipX": 450, "clipY": 376, "rx": 46, "ry": 34 },
+    "browLeft": { "x": 366, "y": 344 },
+    "browRight": { "x": 512, "y": 344 },
+    "browColors": ["#A94E33", "#8A3E27", "#6E2E1C"],
+    "mouth": { "x": 439, "y": 483 },
+    "blushLeft": { "x": 356, "y": 468 },
+    "blushRight": { "x": 520, "y": 468 },
+    "armLeftPivot": { "x": 350, "y": 588 },
+    "armRightPivot": { "x": 525, "y": 588 },
+    "earLeftPivot": { "x": 316, "y": 272 },
+    "earRightPivot": { "x": 548, "y": 272 },
+    "antlerLeftPivot": { "x": 360, "y": 178 },
+    "antlerRightPivot": { "x": 504, "y": 178 },
+    "accLeftPivot": { "x": 265, "y": 315 },
+    "accRightPivot": { "x": 625, "y": 325 },
+    "bagPivot": { "x": 318, "y": 725 },
+    "tailPivot": { "x": 495, "y": 765 },
+    "dynamicEyes": true,
+    "parametricMouth": true,
+    "proceduralBrows": true
+  },
+  "layers": [
+    { "id": "tail", "label": "红白条纹尾巴", "visible": true, "explode": [155, 55] },
+    { "id": "back_hair", "label": "大波浪后发", "visible": true, "explode": [-165, -20] },
+    { "id": "body_base", "label": "身体与红格裙", "visible": true, "explode": [0, 85] },
+    { "id": "bag", "label": "斜挎小皮包", "visible": true, "explode": [-195, 100] },
+    { "id": "arm_left", "label": "左手臂", "visible": true, "explode": [-135, 35] },
+    { "id": "arm_right", "label": "右手臂", "visible": true, "explode": [135, 35] },
+    { "id": "ear_left", "label": "左小熊猫耳", "visible": true, "explode": [-155, -135] },
+    { "id": "ear_right", "label": "右小熊猫耳", "visible": true, "explode": [155, -135] },
+    { "id": "antler_left", "label": "左红鹿角", "visible": true, "explode": [-90, -175] },
+    { "id": "antler_right", "label": "右红鹿角", "visible": true, "explode": [90, -175] },
+    { "id": "head", "label": "头部与面容", "visible": true, "explode": [0, -55] },
+    { "id": "eyes", "label": "动态追踪眼瞳", "visible": true, "explode": [0, -20] },
+    { "id": "hair_bangs", "label": "前额刘海", "visible": true, "explode": [0, -118] },
+    { "id": "hair_side_left", "label": "左鬓发", "visible": true, "explode": [-122, -38] },
+    { "id": "hair_side_right", "label": "右鬓发", "visible": true, "explode": [122, -38] },
+    { "id": "acc_left", "label": "熊猫铃铛发饰", "visible": true, "explode": [-185, -55] },
+    { "id": "acc_right", "label": "雏菊蝴蝶结", "visible": true, "explode": [185, -55] }
+  ],
+  "hairMeshes": [
+    {
+      "id": "back_hair",
+      "x": 138,
+      "y": 142,
+      "w": 602,
+      "h": 686,
+      "cols": 18,
+      "rows": 22,
+      "rootPin": 0.24,
+      "windAmp": 34,
+      "liftAmp": 0.26,
+      "strandFreq": 4.8,
+      "vertFreq": 3.1,
+      "speed": 1.15,
+      "phaseOffset": 0.0,
+      "outerBoost": 0.58
+    },
+    {
+      "id": "head_face",
+      "x": 226,
+      "y": 142,
+      "w": 420,
+      "h": 406,
+      "cols": 20,
+      "rows": 20,
+      "rootPin": 0,
+      "windAmp": 0,
+      "liftAmp": 0,
+      "strandFreq": 0,
+      "vertFreq": 0,
+      "speed": 0,
+      "phaseOffset": 0,
+      "sphereHead": true,
+      "sphereZBias": 0.0
+    },
+    {
+      "id": "hair_bangs",
+      "x": 332,
+      "y": 155,
+      "w": 212,
+      "h": 262,
+      "cols": 14,
+      "rows": 14,
+      "rootPin": 0.34,
+      "windAmp": 15,
+      "liftAmp": 0.22,
+      "strandFreq": 6.5,
+      "vertFreq": 2.6,
+      "speed": 1.55,
+      "phaseOffset": 1.7,
+      "sphereHead": true,
+      "sphereZBias": 0.075
+    },
+    {
+      "id": "hair_side_left",
+      "x": 245,
+      "y": 218,
+      "w": 130,
+      "h": 310,
+      "cols": 10,
+      "rows": 16,
+      "rootPin": 0.20,
+      "windAmp": 22,
+      "liftAmp": 0.24,
+      "strandFreq": 4.2,
+      "vertFreq": 2.9,
+      "speed": 1.38,
+      "phaseOffset": 0.85,
+      "sphereHead": true,
+      "sphereZBias": 0.045
+    },
+    {
+      "id": "hair_side_right",
+      "x": 502,
+      "y": 218,
+      "w": 126,
+      "h": 310,
+      "cols": 10,
+      "rows": 16,
+      "rootPin": 0.20,
+      "windAmp": 22,
+      "liftAmp": 0.24,
+      "strandFreq": 4.2,
+      "vertFreq": 2.9,
+      "speed": 1.38,
+      "phaseOffset": 2.45,
+      "sphereHead": true,
+      "sphereZBias": 0.045
+    },
+    {
+      "id": "tail",
+      "x": 456,
+      "y": 692,
+      "w": 264,
+      "h": 318,
+      "cols": 12,
+      "rows": 14,
+      "rootPin": 0.14,
+      "windAmp": 14,
+      "liftAmp": 0.18,
+      "strandFreq": 2.6,
+      "vertFreq": 2.4,
+      "speed": 1.2,
+      "phaseOffset": 3.1,
+      "isTail": true
+    }
+  ],
+  "hitZones": [
+    { "zone": "acc_left", "label": "熊猫铃铛发饰", "rects": [{ "x0": 175, "y0": 250, "x1": 320, "y1": 465 }] },
+    { "zone": "acc_right", "label": "雏菊蝴蝶结", "rects": [{ "x0": 580, "y0": 275, "x1": 705, "y1": 470 }] },
+    { "zone": "antlers", "label": "红鹿角", "rects": [{ "x0": 225, "y0": 18, "x1": 640, "y1": 185 }] },
+    { "zone": "ear_left", "label": "左小熊猫耳", "rects": [{ "x0": 180, "y0": 150, "x1": 325, "y1": 320 }] },
+    { "zone": "ear_right", "label": "右小熊猫耳", "rects": [{ "x0": 535, "y0": 145, "x1": 685, "y1": 320 }] },
+    { "zone": "cheek", "label": "脸颊", "rects": [{ "x0": 325, "y0": 385, "x1": 545, "y1": 515 }] },
+    { "zone": "head", "label": "摸头区", "rects": [{ "x0": 285, "y0": 175, "x1": 580, "y1": 385 }] },
+    { "zone": "bag", "label": "斜挎小皮包", "rects": [{ "x0": 200, "y0": 720, "x1": 355, "y1": 905 }] },
+    { "zone": "tail", "label": "毛茸茸大尾巴", "rects": [{ "x0": 520, "y0": 725, "x1": 715, "y1": 1005 }] },
+    {
+      "zone": "arms",
+      "label": "针织小袖子",
+      "rects": [
+        { "x0": 250, "y0": 565, "x1": 365, "y1": 815 },
+        { "x0": 510, "y0": 565, "x1": 625, "y1": 815 }
+      ]
+    },
+    { "zone": "body", "label": "红格小裙子", "rects": [{ "x0": 295, "y0": 525, "x1": 585, "y1": 1115 }] }
+  ],
+  "expressions": [
+    { "id": "default", "label": "😊 微笑常态" },
+    { "id": "happy", "label": "😆 开心大笑" },
+    { "id": "surprised", "label": "😮 惊讶" },
+    { "id": "confused", "label": "❓ 疑惑" },
+    { "id": "thinking", "label": "💭 思考" },
+    { "id": "smug", "label": "😏 得意" },
+    { "id": "shy", "label": "😳 害羞" },
+    { "id": "aggrieved", "label": "🥺 委屈" },
+    { "id": "sleepy", "label": "😴 困倦" },
+    { "id": "serious", "label": "😤 认真" },
+    { "id": "angry", "label": "💢 生气" },
+    { "id": "delighted", "label": "🤩 惊喜" }
+  ],
+  "expressionLabels": {
+    "default": "微笑（常态）",
+    "happy": "开心大笑",
+    "surprised": "惊讶",
+    "confused": "疑惑",
+    "thinking": "思考",
+    "smug": "得意",
+    "shy": "害羞",
+    "aggrieved": "委屈",
+    "sleepy": "困倦",
+    "serious": "认真",
+    "angry": "生气",
+    "delighted": "惊喜",
+    "wink": "俏皮眨眼"
+  },
+  "expressionLines": {
+    "default": "嘿嘿~ 保持微笑是最好的元气秘诀哟！",
+    "happy": "哈哈哈~ 今天真是太开心啦！",
+    "surprised": "咦？！发生了什么不得了的事情吗！",
+    "confused": "嗯？歪头想一想……这是什么意思呀？",
+    "thinking": "唔……让我认真动动小脑瓜思考一下……",
+    "smug": "哼哼~ 怎么样，是不是超厉害的！",
+    "shy": "呜、呜哇……别一直盯着人家看啦，脸好烫……",
+    "aggrieved": "呜呜……委屈巴巴，需要摸摸头安慰一下……",
+    "sleepy": "哈啊……好困呀，眼皮都在打架了……Zzz",
+    "serious": "好！接下来要全神贯注、认真对待！",
+    "angry": "哼！生气啦！再欺负我就不理你了哦！",
+    "delighted": "哇塞！！太棒了吧，眼睛都在闪闪发光！"
+  },
+  "actions": [
+    { "id": "wave", "label": "👋 打招呼挥手" },
+    { "id": "jump", "label": "🌟 开心蹦跳" },
+    { "id": "tail", "label": "🦊 摇摇大尾巴" },
+    { "id": "bell", "label": "🔔 摇响熊猫铃铛" },
+    { "id": "headpat", "label": "💕 摸摸头" },
+    { "id": "ears", "label": "🐾 抖抖双耳" }
+  ],
+  "dialogues": {
+    "welcome": {
+      "tag": "初次见面",
+      "lines": [
+        "你好呀~ 我是 Q版-潘迪酱！试试切换左侧的 12 种可爱表情，或者开启摄像头面捕吧~"
+      ]
+    },
+    "camera_on": {
+      "tag": "摄像头面捕已开启",
+      "lines": [
+        "哇~ 看见你啦！试着扭扭头、单眼眨眼或开口说话，我会实时跟着你一起动哦！"
+      ]
+    },
+    "camera_cal": {
+      "tag": "姿态已归零",
+      "lines": ["已将当前坐姿设为正中基准，现在扭头和抬头都会更自然啦~"]
+    },
+    "antlers": {
+      "tag": "红鹿角",
+      "lines": [
+        "呀！红彤彤的鹿角不能随便抓哦~ 会痒痒的！",
+        "哇~ 你是在检查我的鹿角有没有亮晶晶吗？",
+        "轻轻摸一下倒是可以啦，别用力掰哦！"
+      ]
+    },
+    "head": {
+      "tag": "摸摸头",
+      "lines": [
+        "嘿嘿~ 摸头好舒服呀，再来一下嘛~",
+        "呼噜呼噜~ 感觉头发都被你揉得蓬蓬的啦！",
+        "被夸奖的感觉真好，尾巴都忍不住摇起来了~"
+      ]
+    },
+    "headpat_rub": {
+      "tag": "持续摸头中",
+      "lines": [
+        "唔嗯~ 好温柔的手呀，好喜欢被摸头~ ♥",
+        "嘿嘿，再多摸一会儿嘛，超治愈的！",
+        "呼呼~ 小熊猫都要被摸化啦~"
+      ]
+    },
+    "ear_left": {
+      "tag": "左耳敏感区",
+      "lines": [
+        "呀！左边的毛茸茸耳朵很敏感的啦~",
+        "抖抖抖~ 别偷偷捏人家的耳朵尖嘛！",
+        "耳朵可是用来听你说话的雷达哦~"
+      ]
+    },
+    "ear_right": {
+      "tag": "右耳敏感区",
+      "lines": [
+        "唔哇！右耳朵痒痒的，别戳啦~ >_<",
+        "小熊猫的耳朵虽然软乎乎的，但被戳到会害羞哦！",
+        "抖一下把烦恼全甩掉~"
+      ]
+    },
+    "acc_left": {
+      "tag": "熊猫铃铛",
+      "lines": [
+        "叮铃铃~ 小熊猫发卡也在向你打招呼哦！",
+        "听见清脆的铃铛声了吗？这是幸运的声音哟♪",
+        "小熊猫说今天也会是超开心的一天~"
+      ]
+    },
+    "acc_right": {
+      "tag": "雏菊蝴蝶结",
+      "lines": [
+        "这朵小白花和红丝带很配今天的裙子吧~",
+        "蝴蝶结是我早上仔细系好的，不能弄散哦！"
+      ]
+    },
+    "cheek": {
+      "tag": "戳脸颊",
+      "lines": [
+        "噗~ 干嘛戳人家脸蛋啦，会变圆的！",
+        "呜哇！脸颊上的小花纹是小熊猫的专属印记哦~",
+        "捏脸可是要给小饼干作为补偿的！"
+      ]
+    },
+    "tail": {
+      "tag": "大尾巴",
+      "lines": [
+        "哇！大尾巴毛茸茸的，摇起来是不是很解压？",
+        "条纹尾巴是我最骄傲的宝藏，轻轻顺毛就好哦~",
+        "摇呀摇~ 开心的时候尾巴根本停不下来！"
+      ]
+    },
+    "bag": {
+      "tag": "斜挎小包",
+      "lines": [
+        "叮当~ 小包包里藏着脆脆的焦糖饼干哦，要分你一块吗？",
+        "上面的白色毛球挂件是不是和我的尾巴一样软~"
+      ]
+    },
+    "arms": {
+      "tag": "小肉垫袖子",
+      "lines": [
+        "哈喽哈喽~ 看我袖子上的小爪印，可爱吗？",
+        "向你挥挥手，今天也要元气满满呀！"
+      ]
+    },
+    "body": {
+      "tag": "红格穿搭",
+      "lines": [
+        "哒哒~ 今天这身奶白开衫配红格子裙好看吗？",
+        "跳一下！靴子上的毛边暖乎乎的超舒服~"
+      ]
+    }
+  },
+  "defaultWind": {
+    "strength": 0.72,
+    "dir": "auto"
+  },
+  "defaultTheme": "theme-studio",
+  "copyright": {
+    "ownerUrl": "https://x.com/vonzoxo",
+    "ownerLabel": "https://x.com/vonzoxo",
+    "noticeSuffix": "，未经授权严禁商用"
+  },
+  "locales": {
+    "en": {
+      "name": "Pandeer-chan-Q",
+      "subtitle": "Pandeer-chan-Q · 17 Layers",
+      "description": "Nano Banana 3 Multi-Layer · 12 Expressions · WebGL2 Flowing Hair & 2.5D Head Turn",
+      "layerLabels": {
+        "tail": "Striped Tail",
+        "back_hair": "Wavy Back Hair",
+        "body_base": "Cardigan & Skirt",
+        "bag": "Crossbody Bag",
+        "arm_left": "Left Arm",
+        "arm_right": "Right Arm",
+        "ear_left": "Left Panda Ear",
+        "ear_right": "Right Panda Ear",
+        "antler_left": "Left Antler",
+        "antler_right": "Right Antler",
+        "head": "Head & Face",
+        "eyes": "Tracking Eyes",
+        "hair_bangs": "Front Bangs",
+        "hair_side_left": "Left Cheek Lock",
+        "hair_side_right": "Right Cheek Lock",
+        "acc_left": "Panda Bell Pin",
+        "acc_right": "Daisy Ribbon"
+      },
+      "hitZoneLabels": {
+        "acc_left": "Panda Bell Pin",
+        "acc_right": "Daisy Ribbon",
+        "antlers": "Red Antlers",
+        "ear_left": "Left Panda Ear",
+        "ear_right": "Right Panda Ear",
+        "cheek": "Cheek",
+        "head": "Headpat Zone",
+        "bag": "Crossbody Bag",
+        "tail": "Fluffy Tail",
+        "arms": "Paw-Print Sleeves",
+        "body": "Plaid Skirt Outfit"
+      },
+      "expressionButtons": {
+        "default": "😊 Smile",
+        "happy": "😆 Laugh",
+        "surprised": "😮 Surprised",
+        "confused": "❓ Confused",
+        "thinking": "💭 Thinking",
+        "smug": "😏 Smug",
+        "shy": "😳 Shy",
+        "aggrieved": "🥺 Pout",
+        "sleepy": "😴 Sleepy",
+        "serious": "😤 Serious",
+        "angry": "💢 Angry",
+        "delighted": "🤩 Delighted",
+        "wink": "😉 Wink"
+      },
+      "expressionLabels": {
+        "default": "Smile (Default)",
+        "happy": "Big Laugh",
+        "surprised": "Surprised",
+        "confused": "Confused",
+        "thinking": "Thinking",
+        "smug": "Smug",
+        "shy": "Shy",
+        "aggrieved": "Pouty",
+        "sleepy": "Sleepy",
+        "serious": "Serious",
+        "angry": "Angry",
+        "delighted": "Delighted",
+        "wink": "Playful Wink"
+      },
+      "expressionLines": {
+        "default": "Hehe~ Keeping a bright smile is the best secret to staying cheerful!",
+        "happy": "Hahaha~ Today is just the happiest day ever!",
+        "surprised": "Whoa?! Did something super exciting just happen?!",
+        "confused": "Hmm? Tilting my head... what does that mean?",
+        "thinking": "Mmm... let me put on my thinking cap for a second...",
+        "smug": "Heh~ Pretty impressive, right?",
+        "shy": "W-waah... stop staring at me like that, my cheeks are burning...",
+        "aggrieved": "Sniff... feeling a little pouty, I need headpats to feel better...",
+        "sleepy": "Yaaawn... so sleepy, my eyelids are getting heavy... Zzz",
+        "serious": "Alright! Full focus mode activated!",
+        "angry": "Hmph! I'm mad now! Keep teasing me and I'll ignore you!",
+        "delighted": "Woooow!! That's amazing — my eyes are literally sparkling!"
+      },
+      "actionButtons": {
+        "wave": "👋 Wave Hello",
+        "jump": "🌟 Happy Jump",
+        "tail": "🦊 Wag Tail",
+        "bell": "🔔 Ring Bell",
+        "headpat": "💕 Headpat",
+        "ears": "🐾 Twitch Ears"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "Welcome",
+          "lines": [
+            "Hi there~ I'm Pandeer-chan-Q! Try the 12 cute expressions on the left, or start webcam face tracking!"
+          ]
+        },
+        "camera_on": {
+          "tag": "Face Cam Active",
+          "lines": [
+            "Ooh~ I can see you! Try turning your head, winking, or speaking — I'll follow you live!"
+          ]
+        },
+        "camera_cal": {
+          "tag": "Recentered",
+          "lines": ["Zeroed your neutral pose! Head turning and nodding will feel super smooth now~"]
+        },
+        "antlers": {
+          "tag": "Red Antlers",
+          "lines": [
+            "Eep! Don't grab my glossy red antlers~ They're ticklish!",
+            "Ooh~ Checking if my antlers are nice and shiny today?",
+            "A gentle pat is okay, just don't tug on them!"
+          ]
+        },
+        "head": {
+          "tag": "Headpat",
+          "lines": [
+            "Hehe~ Headpats feel so cozy, do it again~",
+            "Purr~ You're making my hair all fluffy!",
+            "Being praised feels awesome — my tail won't stop wagging~"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "Patting...",
+          "lines": [
+            "Mmmm~ Your hand is so gentle, I love headpats~ ♥",
+            "Hehe, a little longer please — super relaxing!",
+            "Fwaah~ This little red panda is melting~"
+          ]
+        },
+        "ear_left": {
+          "tag": "Left Ear",
+          "lines": [
+            "Yip! My fluffy left ear is super sensitive~",
+            "Twitch twitch~ No sneaking pinches on my ear tips!",
+            "My ears are radar dishes for listening to you~"
+          ]
+        },
+        "ear_right": {
+          "tag": "Right Ear",
+          "lines": [
+            "Wah! My right ear is ticklish, stop poking~ >_<",
+            "Even though red-panda ears are soft, poking makes me shy!",
+            "One quick ear shake sends all worries flying~"
+          ]
+        },
+        "acc_left": {
+          "tag": "Panda Bell",
+          "lines": [
+            "Jingle jingle~ The little panda hairpin says hi too!",
+            "Hear that crisp bell chime? That's the sound of good luck ♪",
+            "Little Panda says today is gonna be an awesome day~"
+          ]
+        },
+        "acc_right": {
+          "tag": "Daisy Ribbon",
+          "lines": [
+            "This little white daisy and red ribbon match my skirt so well, right?",
+            "I tied this bow super neatly this morning — don't untie it!"
+          ]
+        },
+        "cheek": {
+          "tag": "Cheek Poke",
+          "lines": [
+            "Pff~ Why are you poking my cheeks? They'll puff up!",
+            "Hey! Those little brown cheek stripes are my signature red-panda marks~",
+            "Pinching cheeks costs one caramel cookie as compensation!"
+          ]
+        },
+        "tail": {
+          "tag": "Fluffy Tail",
+          "lines": [
+            "Whoa! Isn't watching my fluffy striped tail wag super satisfying?",
+            "My striped tail is my pride and joy — gentle brushing only~",
+            "Swish swish~ When I'm happy it just won't stop wagging!"
+          ]
+        },
+        "bag": {
+          "tag": "Crossbody Bag",
+          "lines": [
+            "Clink~ I hid crunchy caramel cookies inside my little bag! Want one?",
+            "Isn't the fluffy white pom-pom charm just as soft as my tail~"
+          ]
+        },
+        "arms": {
+          "tag": "Paw Sleeves",
+          "lines": [
+            "Hello hello~ Look at the cute paw prints on my knit sleeves!",
+            "Waving at you — stay energized today!"
+          ]
+        },
+        "body": {
+          "tag": "Plaid Outfit",
+          "lines": [
+            "Ta-da~ Do you like my cream cardigan and red plaid skirt today?",
+            "Boing! The fluffy trim on these boots is super warm and comfy~"
+          ]
+        }
+      }
+    },
+    "ja": {
+      "name": "ちびパンディちゃん",
+      "subtitle": "ちびパンディちゃん · 17 独立レイヤー",
+      "description": "Nano Banana 3 マルチレイヤー分解 · 12 表情 · WebGL2 髪揺れ＆2.5D 球面首振り",
+      "layerLabels": {
+        "tail": "しましま尻尾",
+        "back_hair": "ウェーブ後ろ髪",
+        "body_base": "カーディガン＆チェックスカート",
+        "bag": "ショルダーバッグ",
+        "arm_left": "左腕",
+        "arm_right": "右腕",
+        "ear_left": "左レッサーパンダ耳",
+        "ear_right": "右レッサーパンダ耳",
+        "antler_left": "左の赤い鹿角",
+        "antler_right": "右の赤い鹿角",
+        "head": "頭部＆表情",
+        "eyes": "視線追従アイ",
+        "hair_bangs": "前髪",
+        "hair_side_left": "左サイド髪",
+        "hair_side_right": "右サイド髪",
+        "acc_left": "パンダ鈴ピン",
+        "acc_right": "デイジーリボン"
+      },
+      "hitZoneLabels": {
+        "acc_left": "パンダ鈴ピン",
+        "acc_right": "デイジーリボン",
+        "antlers": "赤い鹿角",
+        "ear_left": "左耳",
+        "ear_right": "右耳",
+        "cheek": "ほっぺ",
+        "head": "なでなでゾーン",
+        "bag": "ショルダーバッグ",
+        "tail": "もふもふ尻尾",
+        "arms": "肉球ニット袖",
+        "body": "赤チェックコーデ"
+      },
+      "expressionButtons": {
+        "default": "😊 微笑み",
+        "happy": "😆 大笑い",
+        "surprised": "😮 驚き",
+        "confused": "❓ 疑問",
+        "thinking": "💭 考え中",
+        "smug": "😏 ドヤ顔",
+        "shy": "😳 照れ",
+        "aggrieved": "🥺 しょんぼり",
+        "sleepy": "😴 眠い",
+        "serious": "😤 真剣",
+        "angry": "💢 おこ",
+        "delighted": "🤩 大喜び",
+        "wink": "😉 ウインク"
+      },
+      "expressionLabels": {
+        "default": "微笑み（標準）",
+        "happy": "大笑い",
+        "surprised": "驚き",
+        "confused": "疑問",
+        "thinking": "考え中",
+        "smug": "ドヤ顔",
+        "shy": "照れ",
+        "aggrieved": "しょんぼり",
+        "sleepy": "眠い",
+        "serious": "真剣",
+        "angry": "おこ",
+        "delighted": "大喜び",
+        "wink": "ウインク"
+      },
+      "expressionLines": {
+        "default": "えへへ〜 笑顔をキープするのが一番の元気のひけつだよっ！",
+        "happy": "あはは〜 今日はすっごく楽しいねっ！",
+        "surprised": "えっ？！ なにかすごいことが起きたの？！",
+        "confused": "んー？ 首をかしげて考えちゃう…どういう意味かな？",
+        "thinking": "うーん…ちょっと真剣に考え中だよ…",
+        "smug": "ふふん〜 どうどう？ すごいでしょっ！",
+        "shy": "う、うわぁ…そんなにじっと見ないでよぉ、顔が熱いよぉ…",
+        "aggrieved": "うぅ…しょんぼりだよ…なでなでして慰めてほしいな…",
+        "sleepy": "ふぁあ…眠くなっちゃった…まぶたが重いよぉ…Zzz",
+        "serious": "よしっ！ ここからは全力集中でいくよ！",
+        "angry": "ぷんっ！ おこったぞー！ いじめるなら知らないもん！",
+        "delighted": "わぁぁ！！ すごすぎるっ、おめめがキラキラしちゃう！"
+      },
+      "actionButtons": {
+        "wave": "👋 手をふる",
+        "jump": "🌟 ぴょんぴょん",
+        "tail": "🦊 尻尾ふりふり",
+        "bell": "🔔 パンダ鈴ならす",
+        "headpat": "💕 なでなで",
+        "ears": "🐾 お耳ぴくぴく"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "はじめまして",
+          "lines": [
+            "こんにちは〜 ちびパンディちゃんだよ！ 左の 12 種類の表情やカメラ顔トラッキングを試してみてね〜"
+          ]
+        },
+        "camera_on": {
+          "tag": "顔トラッキング ON",
+          "lines": [
+            "わぁ〜 見えるよ！ 首を傾げたりウインクしたりお話しすると、リアルタイムで一緒に動くよっ！"
+          ]
+        },
+        "camera_cal": {
+          "tag": "正面リセット",
+          "lines": ["今の姿勢を正面基準にセットしたよ！ 首振りもさらにスムーズになるね〜"]
+        },
+        "antlers": {
+          "tag": "赤い鹿角",
+          "lines": [
+            "きゃっ！ 赤い鹿角はくすぐったいから勝手に掴んじゃダメ〜！",
+            "わぁ〜 ツヤツヤかチェックしてくれてるの？",
+            "やさしく触るだけならいいよ、引っ張らないでね！"
+          ]
+        },
+        "head": {
+          "tag": "なでなで",
+          "lines": [
+            "えへへ〜 なでなで気持ちいいなぁ、もう一回〜",
+            "ふふっ〜 髪がふわふわになっちゃうよ！",
+            "褒められると尻尾まで勝手にふりふりしちゃう〜"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "なでなで中…",
+          "lines": [
+            "んぅ〜 やさしい手だなぁ、なでなで大好き〜 ♥",
+            "えへへ、もうちょっとだけ撫でて〜 癒されるよ！",
+            "ふわぁ〜 小パンダとろけちゃうよ〜"
+          ]
+        },
+        "ear_left": {
+          "tag": "左耳ゾーン",
+          "lines": [
+            "ひゃっ！ 左のもふもふ耳は敏感なんだよ〜",
+            "ぴくぴく〜 耳の先をつまんじゃダメっ！",
+            "お耳はキミの声を聞くレーダーなんだよ〜"
+          ]
+        },
+        "ear_right": {
+          "tag": "右耳ゾーン",
+          "lines": [
+            "うわっ！ 右耳くすぐったいよぉ、つんつんしないで〜 >_<",
+            "ふわふわだけど触られると照れちゃうんだよ！",
+            "ぴくっと振って悩みごとも吹き飛ばそ〜"
+          ]
+        },
+        "acc_left": {
+          "tag": "パンダ鈴",
+          "lines": [
+            "ちりんちりん〜 パンダ髪飾りもごあいさつしてるよ！",
+            "澄んだ鈴の音が聞こえた？ 幸運の音色だよ♪",
+            "パンダちゃんも今日は最高の一日になるって言ってるよ〜"
+          ]
+        },
+        "acc_right": {
+          "tag": "デイジーリボン",
+          "lines": [
+            "白いお花と赤いリボン、今日のスカートにぴったりでしょ〜",
+            "朝きれいに結んだからほどかないでね！"
+          ]
+        },
+        "cheek": {
+          "tag": "ほっぺツンツン",
+          "lines": [
+            "ぷっ〜 ほっぺツンツンしないでよぉ、まんまるになっちゃう！",
+            "ほっぺの模様はレッサーパンダのチャームポイントなんだよ〜",
+            "ほっぺをつまんだらキャラメルクッキーでお詫びしてね！"
+          ]
+        },
+        "tail": {
+          "tag": "もふもふ尻尾",
+          "lines": [
+            "わぁ！ しましま尻尾がふりふりするの、見てて癒されるでしょ？",
+            "自慢のしましま尻尾だからやさしくブラッシングしてね〜",
+            "ふりふり〜 嬉しいと尻尾が止まらなくなっちゃう！"
+          ]
+        },
+        "bag": {
+          "tag": "ショルダーバッグ",
+          "lines": [
+            "ちりん〜 バッグの中にサクサクのキャラメルクッキーが入ってるよ、食べる？",
+            "白いポンポン飾り、尻尾とおそろいでふわふわでしょ〜"
+          ]
+        },
+        "arms": {
+          "tag": "肉球ニット袖",
+          "lines": [
+            "やっほー！ お袖の肉球マークかわいいでしょ？",
+            "手をふりふり〜 今日も元気いっぱいでいこうね！"
+          ]
+        },
+        "body": {
+          "tag": "赤チェックコーデ",
+          "lines": [
+            "じゃーん〜 クリームカーディガンと赤チェックスカート似合ってる？",
+            "ぴょんっ！ もこもこブーツがあったかくてお気に入りなの〜"
+          ]
+        }
+      }
+    },
+    "ko": {
+      "name": "치비 판디짱",
+      "subtitle": "치비 판디짱 · 17 독립 레이어",
+      "description": "Nano Banana 3 멀티 레이어 분해 · 12가지 표정 · WebGL2 머리카락 물리 & 2.5D 고개 회전",
+      "layerLabels": {
+        "tail": "줄무늬 꼬리",
+        "back_hair": "웨이브 뒷머리",
+        "body_base": "가디건 & 체크 스커트",
+        "bag": "크로스백",
+        "arm_left": "왼팔",
+        "arm_right": "오른팔",
+        "ear_left": "왼쪽 레서판다 귀",
+        "ear_right": "오른쪽 레서판다 귀",
+        "antler_left": "왼쪽 빨간 사슴뿔",
+        "antler_right": "오른쪽 빨간 사슴뿔",
+        "head": "머리 & 얼굴",
+        "eyes": "시선 추적 눈동자",
+        "hair_bangs": "앞머리",
+        "hair_side_left": "왼쪽 옆머리",
+        "hair_side_right": "오른쪽 옆머리",
+        "acc_left": "판다 방울 핀",
+        "acc_right": "데이지 리본"
+      },
+      "hitZoneLabels": {
+        "acc_left": "판다 방울 핀",
+        "acc_right": "데이지 리본",
+        "antlers": "빨간 사슴뿔",
+        "ear_left": "왼쪽 귀",
+        "ear_right": "오른쪽 귀",
+        "cheek": "볼",
+        "head": "쓰다듬기 구역",
+        "bag": "크로스백",
+        "tail": "복슬복슬 꼬리",
+        "arms": "발바닥 니트 소매",
+        "body": "빨간 체크 코디"
+      },
+      "expressionButtons": {
+        "default": "😊 미소",
+        "happy": "😆 활짝 웃음",
+        "surprised": "😮 놀람",
+        "confused": "❓ 의아함",
+        "thinking": "💭 생각 중",
+        "smug": "😏 으쓱",
+        "shy": "😳 부끄럼",
+        "aggrieved": "🥺 시무룩",
+        "sleepy": "😴 졸림",
+        "serious": "😤 진지함",
+        "angry": "💢 화남",
+        "delighted": "🤩 감격",
+        "wink": "😉 윙크"
+      },
+      "expressionLabels": {
+        "default": "미소 (기본)",
+        "happy": "활짝 웃음",
+        "surprised": "놀람",
+        "confused": "의아함",
+        "thinking": "생각 중",
+        "smug": "으쓱",
+        "shy": "부끄럼",
+        "aggrieved": "시무룩",
+        "sleepy": "졸림",
+        "serious": "진지함",
+        "angry": "화남",
+        "delighted": "감격",
+        "wink": "상큼 윙크"
+      },
+      "expressionLines": {
+        "default": "헤헤~ 환한 미소를 유지하는 게 최고의 활력 비결이에요!",
+        "happy": "하하하~ 오늘 정말 너무 신나고 행복해요!",
+        "surprised": "어엇?! 무슨 엄청난 일이 일어난 건가요?!",
+        "confused": "음? 고개를 갸웃… 이건 무슨 뜻일까요?",
+        "thinking": "으음… 잠깐 진지하게 고민 좀 해볼게요…",
+        "smug": "흥흥~ 어때요, 정말 대단하죠!",
+        "shy": "으, 으아… 그렇게 뚫어지게 쳐다보지 마세요, 얼굴이 뜨거워요…",
+        "aggrieved": "훌쩍… 시무룩해졌어요, 머리 쓰다듬어 주셔야 풀릴 것 같아요…",
+        "sleepy": "하아암… 너무 졸려요, 눈꺼풀이 스르르 감겨요… Zzz",
+        "serious": "좋아요! 이제부터 완벽 집중 모드로 임할게요!",
+        "angry": "흥! 화났어요! 자꾸 놀리면 안 놀아줄 거예요!",
+        "delighted": "우와아!! 진짜 최고예요, 눈이 별처럼 반짝반짝 빛나요!"
+      },
+      "actionButtons": {
+        "wave": "👋 손 흔들기",
+        "jump": "🌟 폴짝 점프",
+        "tail": "🦊 꼬리 살랑살랑",
+        "bell": "🔔 판다 방울 울리기",
+        "headpat": "💕 쓰다듬기",
+        "ears": "🐾 귀 쫑긋쫑긋"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "반가워요",
+          "lines": [
+            "안녕~ 나는 치비 판디짱이야! 왼쪽의 12가지 귀여운 표정과 웹캠 얼굴 추적을 체험해 봐~"
+          ]
+        },
+        "camera_on": {
+          "tag": "얼굴 추적 켜짐",
+          "lines": [
+            "와~ 보인다! 고개를 돌리거나 윙크하고 말해 보면 실시간으로 따라 움직일게!"
+          ]
+        },
+        "camera_cal": {
+          "tag": "정면 초기화",
+          "lines": ["현재 자세를 정면 기준으로 맞췄어요! 이제 고개 움직임이 훨씬 자연스러워요~"]
+        },
+        "antlers": {
+          "tag": "빨간 사슴뿔",
+          "lines": [
+            "꺅! 반짝이는 빨간 사슴뿔은 간지러우니까 함부로 잡으면 안 돼요~",
+            "와~ 오늘 사슴뿔이 반짝반짝한지 확인하는 거예요?",
+            "살짝 만지는 건 괜찮지만 세게 잡아당기면 안 돼요!"
+          ]
+        },
+        "head": {
+          "tag": "쓰다듬기",
+          "lines": [
+            "헤헤~ 머리 쓰다듬어 주니까 너무 기분 좋아요, 한 번만 더~",
+            "그르릉~ 머리카락이 몽실몽실해지는 기분이에요!",
+            "칭찬받으니까 꼬리가 저절로 살랑살랑 흔들려요~"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "쓰다듬는 중...",
+          "lines": [
+            "으응~ 손길이 너무 다정해요, 쓰다듬기 최고~ ♥",
+            "헤헤, 조금만 더 쓰다듬어 주세요, 완전 힐링돼요!",
+            "후와아~ 아기 레서판다 녹아내릴 것 같아요~"
+          ]
+        },
+        "ear_left": {
+          "tag": "왼쪽 귀",
+          "lines": [
+            "앗! 왼쪽 복슬복슬한 귀는 엄청 민감해요~",
+            "쫑긋쫑긋~ 귀 끝을 몰래 꼬집으면 안 돼요!",
+            "내 귀는 네 목소리를 듣는 전용 레이더야~"
+          ]
+        },
+        "ear_right": {
+          "tag": "오른쪽 귀",
+          "lines": [
+            "으악! 오른쪽 귀 간지러워요, 찌르지 마세요~ >_<",
+            "부드럽긴 하지만 자꾸 찌르면 부끄러워요!",
+            "귀 한 번 털고 고민도 싹 날려버려요~"
+          ]
+        },
+        "acc_left": {
+          "tag": "판다 방울",
+          "lines": [
+            "딸랑딸랑~ 아기 판다 머리핀도 인사하고 있어요!",
+            "맑은 방울 소리 들렸나요? 행운의 소리예요♪",
+            "판다 친구도 오늘 완전 행복한 하루가 될 거래요~"
+          ]
+        },
+        "acc_right": {
+          "tag": "데이지 리본",
+          "lines": [
+            "하얀 데이지 꽃이랑 빨간 리본이 오늘 치마랑 찰떡이죠?",
+            "아침에 정성껏 묶은 리본이니까 풀면 안 돼요!"
+          ]
+        },
+        "cheek": {
+          "tag": "볼 콕콕",
+          "lines": [
+            "푸핫~ 왜 자꾸 볼을 찌르세요, 동그래진단 말이에요!",
+            "볼에 있는 갈색 무늬는 레서판다만의 시그니처예요~",
+            "볼 꼬집었으니까 카라멜 쿠키 하나로 보상해 주세요!"
+          ]
+        },
+        "tail": {
+          "tag": "복슬복슬 꼬리",
+          "lines": [
+            "와! 복슬복슬 줄무늬 꼬리 흔드는 거 보니까 힐링되죠?",
+            "내가 제일 아끼는 줄무늬 꼬리니까 살살 빗어 줘야 해~",
+            "살랑살랑~ 기분 좋을 땐 꼬리가 멈추질 않아요!"
+          ]
+        },
+        "bag": {
+          "tag": "크로스백",
+          "lines": [
+            "짤랑~ 가방 안에 바삭한 카라멜 쿠키 숨겨뒀는데 하나 줄까요?",
+            "하얀 폼폼 키링도 내 꼬리만큼 폭신폭신하죠~"
+          ]
+        },
+        "arms": {
+          "tag": "발바닥 소매",
+          "lines": [
+            "안녕안녕~ 니트 소매에 그려진 귀여운 발바닥 무늬 좀 봐요!",
+            "손 흔들며 응원할게요, 오늘도 힘차게 파이팅!"
+          ]
+        },
+        "body": {
+          "tag": "빨간 체크 코디",
+          "lines": [
+            "짠~ 크림 가디건에 빨간 체크 스커트 코디 예쁘죠?",
+            "폴짝! 털 트리밍 부츠가 포근해서 너무 편해요~"
+          ]
+        }
+      }
+    }
+  }
+}

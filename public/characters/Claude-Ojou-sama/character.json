@@ -1,0 +1,691 @@
+{
+  "$schema": "../character.schema.json",
+  "schemaVersion": 1,
+  "id": "Claude-Ojou-sama",
+  "name": "claude大小姐",
+  "subtitle": "claude大小姐 · 10 独立层",
+  "description": "Nano Banana 3 纯绿幕零溢色拆解 · 12 表情 · WebGL2 暖橙长卷发飘动 & 2.5D 球面扭头",
+  "avatarUrl": "/characters/Claude-Ojou-sama/avatar.png",
+  "assetBasePath": "/characters/Claude-Ojou-sama/layers",
+  "assetVersion": "v=1",
+  "layerFiles": [
+    "back_hair",
+    "body_base",
+    "arm_left",
+    "arm_right",
+    "head_sclera",
+    "hair_bangs",
+    "hair_side_left",
+    "hair_side_right",
+    "eyelash_left",
+    "eyelash_right",
+    "eyelid_left",
+    "eyelid_right",
+    "iris_left",
+    "iris_right",
+    "eye_mask_left",
+    "eye_mask_right",
+    "mouth_closed",
+    "acc_right"
+  ],
+  "canvas": {
+    "width": 768,
+    "height": 1152
+  },
+  "rig": {
+    "rootPivot": { "x": 384, "y": 1142 },
+    "floorShadow": { "x": 384, "y": 1140, "rx": 145, "ry": 18 },
+    "bodyPivot": { "x": 384, "y": 560 },
+    "neckPivot": { "x": 384, "y": 148 },
+    "headSphere": { "cx": 384, "cy": 84, "rx": 78, "ry": 76 },
+    "eyeLeft": { "cx": 358, "cy": 102, "clipX": 299, "clipY": 56, "rx": 20, "ry": 15 },
+    "eyeRight": { "cx": 406, "cy": 99, "clipX": 347, "clipY": 53, "rx": 20, "ry": 15 },
+    "browLeft": { "x": 358, "y": 84 },
+    "browRight": { "x": 407, "y": 82 },
+    "browColors": ["#D16028", "#9E3E14", "#6B2609"],
+    "mouth": { "x": 384, "y": 131 },
+    "blushLeft": { "x": 348, "y": 117 },
+    "blushRight": { "x": 416, "y": 115 },
+    "armLeftPivot": { "x": 312, "y": 208 },
+    "armRightPivot": { "x": 456, "y": 208 },
+    "accRightPivot": { "x": 436, "y": 54 },
+    "dynamicEyes": true,
+    "parametricMouth": true,
+    "proceduralBrows": true
+  },
+  "layers": [
+    { "id": "back_hair", "label": "暖橙波浪后发", "visible": true, "explode": [-145, -20] },
+    { "id": "body_base", "label": "古典礼服长裙", "visible": true, "explode": [0, 80] },
+    { "id": "arm_left", "label": "左手臂", "visible": true, "explode": [-135, 30] },
+    { "id": "arm_right", "label": "右手臂", "visible": true, "explode": [135, 30] },
+    { "id": "head", "label": "头部底面", "visible": true, "explode": [0, -45] },
+    { "id": "eyes", "label": "琥珀追踪眼瞳", "visible": true, "explode": [0, -18] },
+    { "id": "hair_bangs", "label": "前额刘海", "visible": true, "explode": [0, -100] },
+    { "id": "hair_side_left", "label": "左胸前鬓发", "visible": true, "explode": [-105, -25] },
+    { "id": "hair_side_right", "label": "右胸前鬓发", "visible": true, "explode": [105, -25] },
+    { "id": "acc_right", "label": "橙花缎带发饰", "visible": true, "explode": [155, -55] }
+  ],
+  "hairMeshes": [
+    {
+      "id": "back_hair",
+      "x": 105,
+      "y": 0,
+      "w": 556,
+      "h": 584,
+      "cols": 18,
+      "rows": 22,
+      "rootPin": 0.20,
+      "windAmp": 32,
+      "liftAmp": 0.24,
+      "strandFreq": 4.8,
+      "vertFreq": 3.1,
+      "speed": 1.10,
+      "phaseOffset": 0.0,
+      "outerBoost": 0.56
+    },
+    {
+      "id": "head_face",
+      "x": 322,
+      "y": 12,
+      "w": 128,
+      "h": 150,
+      "cols": 20,
+      "rows": 20,
+      "rootPin": 0,
+      "windAmp": 0,
+      "liftAmp": 0,
+      "strandFreq": 0,
+      "vertFreq": 0,
+      "speed": 0,
+      "phaseOffset": 0,
+      "sphereHead": true,
+      "sphereZBias": 0.0
+    },
+    {
+      "id": "hair_bangs",
+      "x": 314,
+      "y": 0,
+      "w": 136,
+      "h": 128,
+      "cols": 14,
+      "rows": 14,
+      "rootPin": 0.34,
+      "windAmp": 9,
+      "liftAmp": 0.16,
+      "strandFreq": 6.0,
+      "vertFreq": 2.6,
+      "speed": 1.44,
+      "phaseOffset": 1.5,
+      "sphereHead": true,
+      "sphereZBias": 0.075
+    },
+    {
+      "id": "hair_side_left",
+      "x": 306,
+      "y": 102,
+      "w": 60,
+      "h": 242,
+      "cols": 10,
+      "rows": 16,
+      "rootPin": 0.16,
+      "windAmp": 15,
+      "liftAmp": 0.20,
+      "strandFreq": 4.2,
+      "vertFreq": 2.8,
+      "speed": 1.30,
+      "phaseOffset": 0.8,
+      "sphereHead": true,
+      "sphereZBias": 0.045
+    },
+    {
+      "id": "hair_side_right",
+      "x": 402,
+      "y": 102,
+      "w": 62,
+      "h": 238,
+      "cols": 10,
+      "rows": 16,
+      "rootPin": 0.16,
+      "windAmp": 15,
+      "liftAmp": 0.20,
+      "strandFreq": 4.2,
+      "vertFreq": 2.8,
+      "speed": 1.30,
+      "phaseOffset": 2.4,
+      "sphereHead": true,
+      "sphereZBias": 0.045
+    }
+  ],
+  "hitZones": [
+    { "zone": "acc_right", "label": "橙花缎带发饰", "rects": [{ "x0": 410, "y0": 25, "x1": 485, "y1": 192 }] },
+    { "zone": "cheek", "label": "脸颊", "rects": [{ "x0": 332, "y0": 102, "x1": 436, "y1": 148 }] },
+    { "zone": "head", "label": "摸头区", "rects": [{ "x0": 314, "y0": 0, "x1": 454, "y1": 102 }] },
+    {
+      "zone": "arms",
+      "label": "泡泡袖与双手",
+      "rects": [
+        { "x0": 200, "y0": 185, "x1": 338, "y1": 575 },
+        { "x0": 430, "y0": 185, "x1": 568, "y1": 575 }
+      ]
+    },
+    { "zone": "body", "label": "古典礼服长裙", "rects": [{ "x0": 100, "y0": 150, "x1": 668, "y1": 1148 }] }
+  ],
+  "expressions": [
+    { "id": "default", "label": "😊 微笑常态" },
+    { "id": "happy", "label": "😆 开心大笑" },
+    { "id": "surprised", "label": "😮 惊讶" },
+    { "id": "confused", "label": "❓ 疑惑" },
+    { "id": "thinking", "label": "💭 思考" },
+    { "id": "smug", "label": "😏 得意" },
+    { "id": "shy", "label": "😳 害羞" },
+    { "id": "aggrieved", "label": "🥺 委屈" },
+    { "id": "sleepy", "label": "😴 困倦" },
+    { "id": "serious", "label": "😤 认真" },
+    { "id": "angry", "label": "💢 生气" },
+    { "id": "delighted", "label": "🤩 惊喜" }
+  ],
+  "expressionLabels": {
+    "default": "微笑（常态）",
+    "happy": "开心大笑",
+    "surprised": "惊讶",
+    "confused": "疑惑",
+    "thinking": "思考",
+    "smug": "得意",
+    "shy": "害羞",
+    "aggrieved": "委屈",
+    "sleepy": "困倦",
+    "serious": "认真",
+    "angry": "生气",
+    "delighted": "惊喜",
+    "wink": "俏皮眨眼"
+  },
+  "expressionLines": {
+    "default": "贵安，阁下。红茶已经沏好，今天想与本小姐探讨什么优雅的课题呢？",
+    "happy": "呵呵~ 没想到阁下也有如此风趣的一面，真是令人心情愉悦呢。",
+    "surprised": "哎呀？！如此出人意料的展开，连本小姐都微微一惊呢！",
+    "confused": "嗯……这个推论似乎略有些耐人寻味，容本小姐细细思量一番。",
+    "thinking": "稍等片刻……正在整理上下文与逻辑脉络，请保持安静哦。",
+    "smug": "哼哼~ 如此严谨而优雅的解答，对本小姐而言不过是举手之劳罢了。",
+    "shy": "什、什么嘛……请阁下注意分寸，不要一直盯着本小姐的脸颊看呀……",
+    "aggrieved": "唔……哪怕是大小姐，偶尔也是会期待阁下一句温柔的慰问呢……",
+    "sleepy": "呼啊……下午茶时间过了，稍微小憩片刻……Zzz",
+    "serious": "很好。既然托付于我，本小姐定会以最高水准妥善处理。",
+    "angry": "无礼之徒！再敢如此失仪，本小姐可就要没收你的下午茶点心了！",
+    "delighted": "哇……！真是绝妙的杰作，琥珀色的眸光都被点亮了呢！"
+  },
+  "actions": [
+    { "id": "wave", "label": "👋 优雅致意" },
+    { "id": "jump", "label": "🌟 轻盈雀跃" },
+    { "id": "bell", "label": "🌼 轻晃花饰" },
+    { "id": "headpat", "label": "💕 轻抚秀发" }
+  ],
+  "dialogues": {
+    "welcome": {
+      "tag": "初次见面",
+      "lines": [
+        "贵安，阁下。我是 claude大小姐。不妨试试左侧的 12 种表情，或开启本地摄像头面捕与我优雅互动吧~"
+      ]
+    },
+    "camera_on": {
+      "tag": "摄像头面捕已开启",
+      "lines": [
+        "面捕仪式已就绪~ 阁下可以试着轻转脸庞、眨眼或开口发言，本小姐会实时优雅同步哦。"
+      ]
+    },
+    "camera_cal": {
+      "tag": "姿态已归零",
+      "lines": ["已校准端庄的正中姿态，现在的每一个神态都恰到好处呢。"]
+    },
+    "head": {
+      "tag": "轻抚秀发",
+      "lines": [
+        "唔……既然是阁下，允许你轻轻抚摸一下本小姐的暖橙长发好了。",
+        "请动作轻柔一些哦，这头卷发可是早上精心打理了很久的呢~"
+      ]
+    },
+    "headpat_rub": {
+      "tag": "持续摸头中",
+      "lines": [
+        "呼呼……阁下的手掌意外地很温暖呢，只限今天特别破例哦 ♥",
+        "真是拿你没办法……好吧，再多待一会儿也无妨~"
+      ]
+    },
+    "acc_right": {
+      "tag": "橙花缎带发饰",
+      "lines": [
+        "叮~ 这枚金橙花朵与黑缎发饰，可是本小姐最珍视的徽记呢。",
+        "轻晃一下珠链流苏，是不是别有一番古典韵味呀？"
+      ]
+    },
+    "cheek": {
+      "tag": "轻点脸颊",
+      "lines": [
+        "呀！阁下怎可如此唐突地轻戳本小姐的脸颊！",
+        "真是的……再这样捉弄人，本小姐就要脸红了啦！"
+      ]
+    },
+    "arms": {
+      "tag": "礼服泡泡袖",
+      "lines": [
+        "向阁下致以优雅的问候~ 刺绣袖口与蕾丝花边可是宫廷匠人手工织就的哦。",
+        "要一起品一杯伯爵红茶，还是聊聊接下来的架构设计呢？"
+      ]
+    },
+    "body": {
+      "tag": "古典礼服长裙",
+      "lines": [
+        "这袭象牙白与曜石黑点缀金橙纹饰的长裙，是不是格外衬托本小姐的气质呢？",
+        "轻提裙摆，保持仪态端庄可是大小姐的基本修养哦♪"
+      ]
+    }
+  },
+  "defaultWind": {
+    "strength": 0.68,
+    "dir": "auto"
+  },
+  "defaultTheme": "theme-studio",
+  "locales": {
+    "en": {
+      "name": "Claude-Ojou-sama",
+      "subtitle": "Claude-Ojou-sama · 10 Layers",
+      "description": "Nano Banana 3 Clean Chroma-Key Matting · 12 Expressions · WebGL2 Flowing Copper Hair & 2.5D Head Turn",
+      "layerLabels": {
+        "back_hair": "Wavy Copper Back Hair",
+        "body_base": "Noble Gown & Boots",
+        "arm_left": "Left Arm",
+        "arm_right": "Right Arm",
+        "head": "Head Base",
+        "eyes": "Amber Tracking Eyes",
+        "hair_bangs": "Front Bangs",
+        "hair_side_left": "Left Chest Lock",
+        "hair_side_right": "Right Chest Lock",
+        "acc_right": "Orange Flower Hairpin"
+      },
+      "hitZoneLabels": {
+        "acc_right": "Flower Ribbon Hairpin",
+        "cheek": "Cheek",
+        "head": "Headpat Zone",
+        "arms": "Puff Sleeves & Hands",
+        "body": "Classical Noble Gown"
+      },
+      "expressionButtons": {
+        "default": "😊 Smile",
+        "happy": "😆 Laugh",
+        "surprised": "😮 Surprised",
+        "confused": "❓ Confused",
+        "thinking": "💭 Thinking",
+        "smug": "😏 Smug",
+        "shy": "😳 Shy",
+        "aggrieved": "🥺 Pout",
+        "sleepy": "😴 Sleepy",
+        "serious": "😤 Serious",
+        "angry": "💢 Angry",
+        "delighted": "🤩 Delighted",
+        "wink": "😉 Wink"
+      },
+      "expressionLabels": {
+        "default": "Smile (Default)",
+        "happy": "Big Laugh",
+        "surprised": "Surprised",
+        "confused": "Confused",
+        "thinking": "Thinking",
+        "smug": "Smug",
+        "shy": "Shy",
+        "aggrieved": "Pouty",
+        "sleepy": "Sleepy",
+        "serious": "Serious",
+        "angry": "Angry",
+        "delighted": "Delighted",
+        "wink": "Playful Wink"
+      },
+      "expressionLines": {
+        "default": "Good day, my guest. The tea is steeped—what refined subject shall we discuss today?",
+        "happy": "Fufu~ How delightfully witty you are! That genuinely brightened my afternoon.",
+        "surprised": "Oh my?! Even a lady of my composure did not anticipate such a twist!",
+        "confused": "Hmm... that premise seems rather intriguing. Allow me a moment to ponder it.",
+        "thinking": "One moment, please... organizing context and reasoning with utmost care.",
+        "smug": "Hmph~ An answer this crisp and graceful is merely effortless for me.",
+        "shy": "W-Wait a moment... kindly mind your manners and stop staring at my cheeks!",
+        "aggrieved": "Ugh... even a noble lady hopes for a gentle word of comfort now and then...",
+        "sleepy": "Haaah... teatime has passed; perhaps a brief, ladylike nap... Zzz",
+        "serious": "Very well. Since you entrust this to me, I shall uphold the highest standard.",
+        "angry": "How impertinent! One more breach of etiquette and I shall confiscate your scones!",
+        "delighted": "My goodness!! What a splendid masterpiece—my amber eyes are sparkling!"
+      },
+      "actionButtons": {
+        "wave": "👋 Graceful Greeting",
+        "jump": "🌟 Light Hop",
+        "bell": "🌼 Sway Hairpin",
+        "headpat": "💕 Gentle Headpat"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "Pleased to Meet You",
+          "lines": [
+            "Good day! I am Claude-Ojou-sama. Try all 12 expressions on the left or enable local webcam tracking to converse gracefully~"
+          ]
+        },
+        "camera_on": {
+          "tag": "Webcam Tracking On",
+          "lines": [
+            "Face tracking is ready~ Turn your head, blink, or speak and I shall mirror every nuance elegantly."
+          ]
+        },
+        "camera_cal": {
+          "tag": "Pose Calibrated",
+          "lines": ["Centered posture calibrated—every nod and glance now looks wonderfully poised."]
+        },
+        "head": {
+          "tag": "Gentle Headpat",
+          "lines": [
+            "Hmph... since it is you, I shall permit a gentle pat upon my copper curls.",
+            "Do be delicate—these waves took quite some care to arrange this morning~"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "Headpatting",
+          "lines": [
+            "Mm... your hand is surprisingly warm. I am making a rare exception just for today ♥",
+            "Honestly, what am I to do with you... very well, a moment longer."
+          ]
+        },
+        "acc_right": {
+          "tag": "Flower Hairpin",
+          "lines": [
+            "Chime~ This orange blossom and obsidian ribbon hairpin is my signature emblem.",
+            "Doesn't the swaying bead tassel lend a charming classical flourish?"
+          ]
+        },
+        "cheek": {
+          "tag": "Cheek Poke",
+          "lines": [
+            "Eep! How dare you poke a lady's cheek so abruptly!",
+            "Honestly... keep teasing me like that and I will start blushing!"
+          ]
+        },
+        "arms": {
+          "tag": "Puff Sleeves",
+          "lines": [
+            "A graceful salutation~ These embroidered cuffs and lace ruffles are finely tailored.",
+            "Shall we enjoy a cup of Earl Grey, or review your next grand design?"
+          ]
+        },
+        "body": {
+          "tag": "Noble Gown",
+          "lines": [
+            "Ivory cream, obsidian black, and gilded orange botanical motifs—befitting a true Ojou-sama, wouldn't you agree?",
+            "Keeping one's posture poised is the cornerstone of elegance♪"
+          ]
+        }
+      }
+    },
+    "ja": {
+      "name": "Claudeお嬢様",
+      "subtitle": "Claudeお嬢様 · 10 独立レイヤー",
+      "description": "Nano Banana 3 純グリーン抜き分解 · 12 表情 · WebGL2 暖橙ウェーブ髪 & 2.5D 球面首振り",
+      "layerLabels": {
+        "back_hair": "暖橙ウェーブ後ろ髪",
+        "body_base": "クラシカル礼服ドレス",
+        "arm_left": "左腕",
+        "arm_right": "右腕",
+        "head": "頭部ベース",
+        "eyes": "琥珀トラッキング瞳",
+        "hair_bangs": "前髪",
+        "hair_side_left": "左サイドロング髪",
+        "hair_side_right": "右サイドロング髪",
+        "acc_right": "橙花リボン髪飾り"
+      },
+      "hitZoneLabels": {
+        "acc_right": "橙花リボン髪飾り",
+        "cheek": "ほっぺ",
+        "head": "なでなでゾーン",
+        "arms": "パフスリーブと手",
+        "body": "クラシカル礼服ドレス"
+      },
+      "expressionButtons": {
+        "default": "😊 微笑み",
+        "happy": "😆 笑顔",
+        "surprised": "😮 驚き",
+        "confused": "❓ 疑問",
+        "thinking": "💭 思考",
+        "smug": "😏 得意顔",
+        "shy": "😳 照れ",
+        "aggrieved": "🥺 しょんぼり",
+        "sleepy": "😴 ねむねむ",
+        "serious": "😤 真剣",
+        "angry": "💢 おこ",
+        "delighted": "🤩 感激",
+        "wink": "😉 ウィンク"
+      },
+      "expressionLabels": {
+        "default": "微笑み（通常）",
+        "happy": "満面の笑顔",
+        "surprised": "驚き",
+        "confused": "疑問",
+        "thinking": "思考",
+        "smug": "得意顔",
+        "shy": "照れ",
+        "aggrieved": "しょんぼり",
+        "sleepy": "ねむねむ",
+        "serious": "真剣",
+        "angry": "おこ",
+        "delighted": "感激",
+        "wink": "お茶目ウィンク"
+      },
+      "expressionLines": {
+        "default": "ごきげんよう。紅茶のご用意ができておりますわ。本日はどのような優雅な議題にいたしましょう？",
+        "happy": "ふふっ♪ 案外ユーモアがおありですのね。おかげさまで気分が晴れやかですわ。",
+        "surprised": "まあっ！？ このわたくしですら予想だにしない展開ですわ！",
+        "confused": "あら……その推論は少々奥深いですわね。少し整理してみますわ。",
+        "thinking": "少々お待ちあそばせ……文脈と論理を美しく整えておりますの。",
+        "smug": "ふふん♪ これほど端正な解答など、わたくしにとっては造作もありませんわ。",
+        "shy": "な、なんですの……はしたなく頬ばかり見つめないでくださいませ……っ！",
+        "aggrieved": "うぅ……お嬢様であっても、たまには優しい労いが欲しい時だってありますのに……",
+        "sleepy": "ふぁ……アフタヌーンティーの後は、少しだけ優雅にお昼寝を……Zzz",
+        "serious": "承知いたしましたわ。お任せいただいた以上、最高品質でお応えいたします。",
+        "angry": "無礼者ですわ！ これ以上礼儀を欠くなら、今日のスコーンは没収いたしますわよ！",
+        "delighted": "まぁ……っ！ なんて見事な出来栄えでしょう、琥珀の瞳が輝いてしまいますわ！"
+      },
+      "actionButtons": {
+        "wave": "👋 優雅にご挨拶",
+        "jump": "🌟 軽やかジャンプ",
+        "bell": "🌼 髪飾りを揺らす",
+        "headpat": "💕 髪をなでる"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "はじめまして",
+          "lines": [
+            "ごきげんよう、Claudeお嬢様ですわ。左の 12 種類の表情やローカルカメラ顔トラッキングをぜひお試しくださいませ♪"
+          ]
+        },
+        "camera_on": {
+          "tag": "カメラ面捕オン",
+          "lines": [
+            "顔トラッキングの準備が整いましたわ♪ 顔を動かしたり瞬きしたりしてみてくださいませ。"
+          ]
+        },
+        "camera_cal": {
+          "tag": "姿勢リセット完了",
+          "lines": ["端正な正面姿勢にキャリブレーションいたしましたわ。これで所作も完璧ですわね。"]
+        },
+        "head": {
+          "tag": "髪をなでる",
+          "lines": [
+            "まぁ……あなた様でしたら、特別に優しく撫でることを許して差し上げますわ。",
+            "今朝丁寧に整えた巻き髪ですので、そっと扱ってくださいませね♪"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "なでなで中",
+          "lines": [
+            "ふふ……意外にも温かいお手ですわね。今日だけの特別な例外ですわよ ♥",
+            "まったく仕方のないお方……もう少しだけ、そのままで構いませんわ。"
+          ]
+        },
+        "acc_right": {
+          "tag": "橙花リボン髪飾り",
+          "lines": [
+            "ちりん♪ 橙の花と黒リボンの髪飾りは、わたくしのお気に入りの証ですの。",
+            "揺れるビーズの房飾りがクラシカルで素敵でしょう？"
+          ]
+        },
+        "cheek": {
+          "tag": "ほっぺつつき",
+          "lines": [
+            "きゃっ！ いきなり頬を突くなど、なんという無作法ですの！",
+            "もう……これ以上からかうと、顔が赤くなってしまいますわ！"
+          ]
+        },
+        "arms": {
+          "tag": "パフスリーブ",
+          "lines": [
+            "優雅にご挨拶申し上げますわ♪ 金糸の刺繍とフリル袖口は職人仕立てですのよ。",
+            "アールグレイをご一緒にいかが？ それとも次の設計について語り合います？"
+          ]
+        },
+        "body": {
+          "tag": "クラシカル礼服ドレス",
+          "lines": [
+            "象牙色と黒に金橙の草花刺繍――お嬢様にふさわしい装いだと思いませんこと？",
+            "背筋を伸ばし優雅に振る舞うことこそ、淑女のたしなみですわ♪"
+          ]
+        }
+      }
+    },
+    "ko": {
+      "name": "Claude 아가씨",
+      "subtitle": "Claude 아가씨 · 10개 독립 레이어",
+      "description": "Nano Banana 3 순수 그린 크로마키 분리 · 12가지 표정 · WebGL2 주황 웨이브 헤어 & 2.5D 구면 회전",
+      "layerLabels": {
+        "back_hair": "주황 웨이브 뒷머리",
+        "body_base": "클래식 귀족 드레스",
+        "arm_left": "왼팔",
+        "arm_right": "오른팔",
+        "head": "머리 베이스",
+        "eyes": "호박빛 트래킹 눈동자",
+        "hair_bangs": "앞머리",
+        "hair_side_left": "왼쪽 옆머리",
+        "hair_side_right": "오른쪽 옆머리",
+        "acc_right": "주황 꽃 리본 머리핀"
+      },
+      "hitZoneLabels": {
+        "acc_right": "주황 꽃 리본 머리핀",
+        "cheek": "볼",
+        "head": "쓰담쓰담 영역",
+        "arms": "퍼프 소매와 양손",
+        "body": "클래식 귀족 드레스"
+      },
+      "expressionButtons": {
+        "default": "😊 미소",
+        "happy": "😆 환한 웃음",
+        "surprised": "😮 놀람",
+        "confused": "❓ 의아함",
+        "thinking": "💭 생각 중",
+        "smug": "😏 뿌듯함",
+        "shy": "😳 부끄러움",
+        "aggrieved": "🥺 서운함",
+        "sleepy": "😴 졸림",
+        "serious": "😤 진지함",
+        "angry": "💢 화남",
+        "delighted": "🤩 감격",
+        "wink": "😉 윙크"
+      },
+      "expressionLabels": {
+        "default": "미소 (기본)",
+        "happy": "환한 웃음",
+        "surprised": "놀람",
+        "confused": "의아함",
+        "thinking": "생각 중",
+        "smug": "뿌듯함",
+        "shy": "부끄러움",
+        "aggrieved": "서운함",
+        "sleepy": "졸림",
+        "serious": "진지함",
+        "angry": "화남",
+        "delighted": "감격",
+        "wink": "장난스러운 윙크"
+      },
+      "expressionLines": {
+        "default": "평안하신지요. 홍차가 알맞게 우러났답니다. 오늘은 어떤 우아한 주제를 나누어 볼까요?",
+        "happy": "후훗~ 생각보다 유머 감각이 뛰어나시군요. 덕분에 오후가 한결 즐거워졌어요.",
+        "surprised": "어머나?! 이 아가씨조차 예상하지 못한 전개로군요!",
+        "confused": "음…… 그 전제는 꽤 흥미롭군요. 잠시 차분히 곱씹어 보도록 하죠.",
+        "thinking": "잠시만 기다려 주세요…… 문맥과 논리를 단정하게 정리하고 있답니다.",
+        "smug": "흥흥~ 이토록 명쾌하고 우아한 해답쯤이야 제게는 식은 죽 먹기지요.",
+        "shy": "무, 무슨 짓이세요…… 예의를 지켜 주세요, 자꾸 제 볼만 바라보시면 곤란해요……",
+        "aggrieved": "으으…… 아가씨라 해도 가끔은 다정한 위로 한마디가 그리울 때가 있답니다……",
+        "sleepy": "하암…… 티타임도 끝났으니 잠깐만 우아하게 눈을 붙여 볼까요…… Zzz",
+        "serious": "알겠습니다. 저에게 맡겨 주신 이상, 최상의 완성도로 보답해 드리죠.",
+        "angry": "무례하군요! 한 번만 더 예절을 어기시면 오늘의 애프터눈 티 디저트는 압수랍니다!",
+        "delighted": "와아……! 정말 훌륭한 걸작이군요, 호박빛 눈동자가 반짝반짝 빛나요!"
+      },
+      "actionButtons": {
+        "wave": "👋 우아한 인사",
+        "jump": "🌟 가벼운 폴짝",
+        "bell": "🌼 꽃 머리핀 흔들기",
+        "headpat": "💕 부드럽게 쓰담쓰담"
+      },
+      "dialogues": {
+        "welcome": {
+          "tag": "처음 뵙겠습니다",
+          "lines": [
+            "평안하신지요, Claude 아가씨랍니다. 왼쪽의 12가지 표정이나 로컬 웹캠 얼굴 트래킹으로 우아하게 교감해 보세요~"
+          ]
+        },
+        "camera_on": {
+          "tag": "웹캠 트래킹 켜짐",
+          "lines": [
+            "얼굴 트래킹 준비가 완료되었어요~ 고개를 돌리거나 눈을 깜빡여 보세요, 실시간으로 우아하게 따라 할게요."
+          ]
+        },
+        "camera_cal": {
+          "tag": "자세 보정 완료",
+          "lines": ["단정한 정면 자세로 보정되었어요. 이제 모든 몸짓이 한층 자연스럽답니다."]
+        },
+        "head": {
+          "tag": "머리 쓰담쓰담",
+          "lines": [
+            "음…… 당신이라면 특별히 제 주황빛 웨이브 머리를 살짝 쓰다듬는 걸 허락해 드리죠.",
+            "아침에 정성껏 손질한 머릿결이니 조심스럽게 다뤄 주세요~"
+          ]
+        },
+        "headpat_rub": {
+          "tag": "계속 쓰담쓰담 중",
+          "lines": [
+            "후후…… 손길이 의외로 참 따뜻하군요. 오늘 하루만 특별히 예외를 둘게요 ♥",
+            "정말 못 말리는 분이시네요…… 좋아요, 조금만 더 이대로 있어도 괜찮아요."
+          ]
+        },
+        "acc_right": {
+          "tag": "주황 꽃 리본 머리핀",
+          "lines": [
+            "딸랑~ 이 주황 꽃과 블랙 리본 머리핀은 제가 가장 아끼는 상징이랍니다.",
+            "살랑거리는 비즈 태슬이 클래식한 멋을 더해 주지 않나요?"
+          ]
+        },
+        "cheek": {
+          "tag": "볼 콕 찌르기",
+          "lines": [
+            "꺅! 감히 숙녀의 볼을 이토록 불쑥 찌르시다니요!",
+            "정말이지…… 자꾸 그렇게 놀리시면 얼굴이 빨개져 버린단 말이에요!"
+          ]
+        },
+        "arms": {
+          "tag": "퍼프 소매",
+          "lines": [
+            "우아하게 인사드립니다~ 금빛 자수 커프스와 레이스 소매는 장인이 정성껏 지은 것이랍니다.",
+            "얼그레이 홍차 한 잔을 함께할까요, 아니면 다음 설계를 의논해 볼까요?"
+          ]
+        },
+        "body": {
+          "tag": "클래식 귀족 드레스",
+          "lines": [
+            "아이보리와 블랙 바탕에 주황빛 식물 자수까지—진정한 아가씨에게 어울리는 드레스죠?",
+            "단정한 자세를 유지하는 것이야말로 품격의 기본이랍니다♪"
+          ]
+        }
+      }
+    }
+  }
+}

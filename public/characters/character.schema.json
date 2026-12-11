@@ -1,0 +1,338 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://pandeer-chan-live2d-studio.local/characters/character.schema.json",
+  "title": "Pandeer Live2D Studio Character Pack (character.json)",
+  "description": "Self-contained Live2D character pack configuration stored at public/characters/<ID>/character.json. Minimal packs only need id, name, and layers; all other fields have safe defaults.",
+  "type": "object",
+  "required": ["id", "name", "layers"],
+  "additionalProperties": false,
+  "definitions": {
+    "point2d": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" }
+      },
+      "additionalProperties": false
+    },
+    "expressionId": {
+      "type": "string",
+      "enum": [
+        "default",
+        "happy",
+        "surprised",
+        "confused",
+        "thinking",
+        "smug",
+        "shy",
+        "aggrieved",
+        "sleepy",
+        "serious",
+        "angry",
+        "delighted",
+        "wink"
+      ]
+    },
+    "actionId": {
+      "type": "string",
+      "enum": ["wave", "jump", "tail", "bell", "headpat", "ears"]
+    },
+    "hitZoneId": {
+      "type": "string",
+      "enum": [
+        "acc_left",
+        "acc_right",
+        "antlers",
+        "ear_left",
+        "ear_right",
+        "cheek",
+        "head",
+        "headpat_rub",
+        "bag",
+        "tail",
+        "arms",
+        "body"
+      ]
+    },
+    "dialogueGroup": {
+      "type": "object",
+      "required": ["tag", "lines"],
+      "properties": {
+        "tag": { "type": "string" },
+        "lines": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "eyeRig": {
+      "type": "object",
+      "required": ["cx", "cy", "rx", "ry"],
+      "properties": {
+        "cx": { "type": "number" },
+        "cy": { "type": "number" },
+        "clipX": { "type": "number" },
+        "clipY": { "type": "number" },
+        "rx": { "type": "number" },
+        "ry": { "type": "number" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer", "minimum": 1, "default": 1 },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z_-]+$",
+      "description": "Folder name under public/characters/<ID>/ (English letters, '-' and '_' only)"
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": "string" },
+    "description": { "type": "string" },
+    "avatarUrl": { "type": "string" },
+    "assetBasePath": { "type": "string" },
+    "assetVersion": { "type": "string" },
+    "layerFiles": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "PNG file stems inside layers/ (without .png). Optional when layers/manifest.json is present."
+    },
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 128 },
+        "height": { "type": "integer", "minimum": 128 }
+      },
+      "additionalProperties": false
+    },
+    "rig": {
+      "type": "object",
+      "description": "Optional skeletal & facial anchor coordinates in logical canvas pixels. Omit fields to inherit the 864x1152 default preset.",
+      "properties": {
+        "rootPivot": { "$ref": "#/definitions/point2d" },
+        "floorShadow": {
+          "type": "object",
+          "required": ["x", "y", "rx", "ry"],
+          "properties": {
+            "x": { "type": "number" },
+            "y": { "type": "number" },
+            "rx": { "type": "number" },
+            "ry": { "type": "number" }
+          },
+          "additionalProperties": false
+        },
+        "bodyPivot": { "$ref": "#/definitions/point2d" },
+        "neckPivot": { "$ref": "#/definitions/point2d" },
+        "headSphere": {
+          "type": "object",
+          "required": ["cx", "cy", "rx", "ry"],
+          "properties": {
+            "cx": { "type": "number" },
+            "cy": { "type": "number" },
+            "rx": { "type": "number" },
+            "ry": { "type": "number" }
+          },
+          "additionalProperties": false
+        },
+        "eyeLeft": { "$ref": "#/definitions/eyeRig" },
+        "eyeRight": { "$ref": "#/definitions/eyeRig" },
+        "browLeft": { "$ref": "#/definitions/point2d" },
+        "browRight": { "$ref": "#/definitions/point2d" },
+        "browColors": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "mouth": { "$ref": "#/definitions/point2d" },
+        "blushLeft": { "$ref": "#/definitions/point2d" },
+        "blushRight": { "$ref": "#/definitions/point2d" },
+        "armLeftPivot": { "$ref": "#/definitions/point2d" },
+        "armRightPivot": { "$ref": "#/definitions/point2d" },
+        "earLeftPivot": { "$ref": "#/definitions/point2d" },
+        "earRightPivot": { "$ref": "#/definitions/point2d" },
+        "antlerLeftPivot": { "$ref": "#/definitions/point2d" },
+        "antlerRightPivot": { "$ref": "#/definitions/point2d" },
+        "accLeftPivot": { "$ref": "#/definitions/point2d" },
+        "accRightPivot": { "$ref": "#/definitions/point2d" },
+        "bagPivot": { "$ref": "#/definitions/point2d" },
+        "tailPivot": { "$ref": "#/definitions/point2d" },
+        "dynamicEyes": { "type": "boolean" },
+        "parametricMouth": { "type": "boolean" },
+        "proceduralBrows": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "layers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "visible", "explode"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "visible": { "type": "boolean" },
+          "explode": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "hairMeshes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "x",
+          "y",
+          "w",
+          "h",
+          "cols",
+          "rows",
+          "rootPin",
+          "windAmp",
+          "liftAmp",
+          "strandFreq",
+          "vertFreq",
+          "speed",
+          "phaseOffset"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "w": { "type": "number" },
+          "h": { "type": "number" },
+          "cols": { "type": "integer", "minimum": 2 },
+          "rows": { "type": "integer", "minimum": 2 },
+          "rootPin": { "type": "number", "minimum": 0, "maximum": 1 },
+          "windAmp": { "type": "number" },
+          "liftAmp": { "type": "number" },
+          "strandFreq": { "type": "number" },
+          "vertFreq": { "type": "number" },
+          "speed": { "type": "number" },
+          "phaseOffset": { "type": "number" },
+          "outerBoost": { "type": "number" },
+          "isTail": { "type": "boolean" },
+          "sphereHead": { "type": "boolean" },
+          "sphereZBias": { "type": "number" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "hitZones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["zone", "label", "rects"],
+        "properties": {
+          "zone": { "$ref": "#/definitions/hitZoneId" },
+          "label": { "type": "string" },
+          "rects": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["x0", "y0", "x1", "y1"],
+              "properties": {
+                "x0": { "type": "number" },
+                "y0": { "type": "number" },
+                "x1": { "type": "number" },
+                "y1": { "type": "number" }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "expressions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "$ref": "#/definitions/expressionId" },
+          "label": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "expressionLabels": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "expressionLines": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "$ref": "#/definitions/actionId" },
+          "label": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "dialogues": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/dialogueGroup" }
+    },
+    "defaultWind": {
+      "type": "object",
+      "properties": {
+        "strength": { "type": "number", "minimum": 0, "maximum": 2 },
+        "dir": { "type": "string", "enum": ["auto", "left", "right"] }
+      },
+      "additionalProperties": false
+    },
+    "defaultTheme": {
+      "type": "string",
+      "enum": ["theme-studio", "theme-sakura", "theme-night", "theme-grid"]
+    },
+    "copyright": {
+      "type": "object",
+      "properties": {
+        "ownerUrl": { "type": "string" },
+        "ownerLabel": { "type": "string" },
+        "noticeSuffix": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "locales": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "description": { "type": "string" },
+          "layerLabels": { "type": "object", "additionalProperties": { "type": "string" } },
+          "hitZoneLabels": { "type": "object", "additionalProperties": { "type": "string" } },
+          "expressionButtons": { "type": "object", "additionalProperties": { "type": "string" } },
+          "expressionLabels": { "type": "object", "additionalProperties": { "type": "string" } },
+          "expressionLines": { "type": "object", "additionalProperties": { "type": "string" } },
+          "actionButtons": { "type": "object", "additionalProperties": { "type": "string" } },
+          "dialogues": { "type": "object", "additionalProperties": { "$ref": "#/definitions/dialogueGroup" } }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
