@@ -226,6 +226,48 @@ body.theme-grid .stage-card {
   box-shadow: 0 0 8px rgba(34, 197, 94, 0.65);
 }
 
+.top-social-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 2px;
+  padding-left: 6px;
+  border-left: 1px solid var(--border);
+}
+.social-circle-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  background: var(--surface-strong);
+  color: var(--text-main);
+  text-decoration: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.social-circle-btn:hover {
+  background: #181412;
+  color: #ffffff;
+  border-color: #181412;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(24, 20, 18, 0.22);
+}
+body.theme-night .social-circle-btn {
+  background: rgba(44, 46, 78, 0.9);
+  color: #fff3ea;
+  border-color: rgba(255, 198, 148, 0.24);
+}
+body.theme-night .social-circle-btn:hover {
+  background: #fff3ea;
+  color: #161829;
+  border-color: #fff3ea;
+  box-shadow: 0 4px 12px rgba(255, 224, 196, 0.26);
+}
+
 /* Character Switcher Button & Glass Popover */
 .char-switcher {
   position: relative;
