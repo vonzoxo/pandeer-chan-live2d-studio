@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦊 Pandeer-chan Live2D Studio
+# 🦌 Pandeer-chan Live2D Studio
 
 **React 19 + TypeScript + 네이티브 WebGL2 메시 변형 + MediaPipe 100% 로컬 웹캠 얼굴 트래킹으로 구축된 Cubism SDK 없는 초경량 Live2D 버추얼 캐릭터 스튜디오 & OBS 투명 배경 방송 오버레이. 단일 폴더 플러그 앤 플레이 캐릭터 팩과 Nano Banana 3 전용 AI 자동 레이어 분리 Agent Skill을 기본 내장했습니다.**
 
