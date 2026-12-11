@@ -4,6 +4,7 @@
 
 **React 19 + TypeScript + ネイティブ WebGL2 メッシュ変形 + MediaPipe ローカル Web カメラ顔トラッキングで構築された、Cubism SDK 不要の軽量 Live2D バーチャルキャラクタースタジオ＆OBS 透過配信オーバーレイ。単一フォルダのプラグ＆プレイ型キャラクターパックと Nano Banana 3 対応 AI レイヤー自動分解 Agent Skill を内蔵しています。**
 
+[![ライブデモ](https://img.shields.io/badge/Live%20Demo-オンライン体験-FF6B35?logo=cloudflare&logoColor=white)](https://pandeer-chan-live2d-studio.123vx.workers.dev)
 [![X: @vonzoxo](https://img.shields.io/badge/X%20をフォロー-@vonzoxo-000000?logo=x&logoColor=white)](https://x.com/vonzoxo)
 [![License: AGPL v3](https://img.shields.io/badge/コードライセンス-AGPL--3.0-blue.svg)](./LICENSE)
 [![Assets: All Rights Reserved](https://img.shields.io/badge/オリジナル素材-All%20Rights%20Reserved-red.svg)](./ASSETS_LICENSE.md)

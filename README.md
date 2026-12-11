@@ -4,6 +4,7 @@
 
 **A lightweight, zero-Cubism-SDK Live2D virtual character studio & transparent OBS broadcast overlay powered by React 19, TypeScript, native WebGL2 mesh deformation, and 100% local MediaPipe webcam face tracking — complete with plug-and-play single-folder character packs and a built-in Nano Banana 3 AI layer-splitting Agent Skill.**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Try%20Online-FF6B35?logo=cloudflare&logoColor=white)](https://pandeer-chan-live2d-studio.123vx.workers.dev)
 [![X: @vonzoxo](https://img.shields.io/badge/Follow%20on%20X-@vonzoxo-000000?logo=x&logoColor=white)](https://x.com/vonzoxo)
 [![License: AGPL v3](https://img.shields.io/badge/Code%20License-AGPL--3.0-blue.svg)](./LICENSE)
 [![Assets: All Rights Reserved](https://img.shields.io/badge/Original%20Art-All%20Rights%20Reserved-red.svg)](./ASSETS_LICENSE.md)
